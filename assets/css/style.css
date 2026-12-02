@@ -210,6 +210,11 @@ header .navbar[data-bs-theme="light"] {
   --bs-navbar-toggler-border-color: var(--clinic-border-ui);
 }
 
+header .navbar-brand {
+  font-family: "Literata", "Literata Fallback", Georgia, "Times New Roman", serif;
+  letter-spacing: -0.015em;
+}
+
 header .navbar-toggler {
   min-width: 44px;
   min-height: 44px;

@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="mapTitle mapDesc">
   <title id="mapTitle">Minimal line map of Meadowside Clinic beside Twickenham Green</title>
-  <desc id="mapDesc">Minimal architectural street diagram showing Twickenham Green between Staines Road and Hampton Road, with Meadowside Clinic at 14 The Green along the northern edge.</desc>
+  <desc id="mapDesc">Minimal architectural street diagram showing Twickenham Green between Staines Road and Hampton Road, Meadowside Clinic at 14 The Green on the northern edge, nearby bus stop for routes 110, 290 and 490, and walking directions toward Strawberry Hill Station (8 minutes) and Twickenham Station (12 minutes).</desc>
 
   <!-- Warm Porcelain ground -->
   <rect width="800" height="500" fill="#FAFCFD" />
 
   <!-- Faint background street grid lines -->
   <g stroke="#E3ECEE" stroke-width="2" fill="none">
-    <line x1="48" y1="50" x2="48" y2="440" />
-    <line x1="615" y1="50" x2="615" y2="440" />
+    <line x1="48" y1="45" x2="48" y2="450" />
+    <line x1="615" y1="45" x2="615" y2="450" />
     <line x1="50" y1="115" x2="750" y2="115" />
     <line x1="50" y1="415" x2="750" y2="415" />
   </g>
 
-  <!-- Twickenham Green (calm Sea-Glass fill) -->
-  <polygon points="210,295 535,245 470,385" fill="#EAF3F5" stroke="#12525E" stroke-width="2.2" stroke-linejoin="round" />
+  <!-- Twickenham Green (soft botanical mist-sage fill) -->
+  <polygon points="210,295 535,245 470,385" fill="#E4F1EE" stroke="#12525E" stroke-width="2.2" stroke-linejoin="round" />
   <text x="392" y="322" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#0C3C45" text-anchor="middle">Twickenham Green</text>
 
   <!-- Primary road strokes (>= 3:1 WCAG non-text contrast on #FAFCFD) -->
@@ -28,21 +28,32 @@
   </g>
 
   <!-- Road labels placed clear of strokes -->
-  <text x="128" y="286" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#385257" text-anchor="middle">Staines Rd (A311)</text>
-  <text x="380" y="456" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#385257" text-anchor="middle">Hampton Rd</text>
-  <text x="692" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#385257" text-anchor="middle">Heath Rd</text>
+  <text x="122" y="286" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#385257" text-anchor="middle">Staines Rd (A311)</text>
+  <text x="412" y="438" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#385257" text-anchor="middle">Hampton Rd</text>
+  <text x="682" y="244" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#385257" text-anchor="middle">Heath Rd</text>
 
-  <!-- Short approach path to 14 The Green clinic frontage -->
-  <path d="M 325 277 L 325 168 L 375 168" fill="none" stroke="#12525E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,6" />
+  <!-- Station walking cues -->
+  <text x="166" y="406" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#0C3C45" text-anchor="middle">&#8601; Strawberry Hill Stn &#183; 8 min</text>
+  <text x="658" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#0C3C45" text-anchor="middle">Twickenham Stn &#183; 12 min &#8594;</text>
+
+  <!-- Nearby Bus Stop marker & pill -->
+  <line x1="514" y1="242" x2="548" y2="192" stroke="#12525E" stroke-width="1.6" stroke-dasharray="4,4" />
+  <circle cx="512" cy="248" r="6" fill="#12525E" stroke="#FAFCFD" stroke-width="2" />
+  <rect x="525" y="160" width="188" height="30" rx="15" fill="#EAF3F5" stroke="#12525E" stroke-width="1.4" />
+  <text x="619" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#0C3C45" text-anchor="middle">Buses 110 &#183; 290 &#183; 490</text>
+
+  <!-- Short level approach tick from Staines Rd to 14 The Green frontage -->
+  <line x1="345" y1="274" x2="345" y2="226" stroke="#12525E" stroke-width="3" stroke-linecap="round" stroke-dasharray="5,5" />
 
   <!-- Clinic Pin -->
-  <circle cx="385" cy="168" r="20" fill="#8A3C54" fill-opacity="0.14" />
-  <circle cx="385" cy="168" r="9" fill="#8A3C54" stroke="#FAFCFD" stroke-width="2.5" />
+  <circle cx="345" cy="212" r="20" fill="#8A3C54" fill-opacity="0.14" />
+  <circle cx="345" cy="212" r="9" fill="#8A3C54" stroke="#FAFCFD" stroke-width="2.5" />
 
-  <!-- Clinic Label Card (completely clear of roads) -->
-  <rect x="240" y="64" width="290" height="66" rx="10" fill="#F5F2ED" stroke="#12525E" stroke-width="1.8" />
-  <text x="385" y="92" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0C3C45" text-anchor="middle">Meadowside Clinic</text>
-  <text x="385" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#6E2C40" text-anchor="middle">14 The Green, TW2 5QA</text>
+  <!-- Clinic Label Card -->
+  <line x1="345" y1="152" x2="345" y2="192" stroke="#12525E" stroke-width="1.6" />
+  <rect x="215" y="86" width="260" height="66" rx="10" fill="#F5F2ED" stroke="#12525E" stroke-width="1.8" />
+  <text x="345" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0C3C45" text-anchor="middle">Meadowside Clinic</text>
+  <text x="345" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#6E2C40" text-anchor="middle">14 The Green, TW2 5QA</text>
 
   <!-- Minimal Compass -->
   <g transform="translate(72, 74)">

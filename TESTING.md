@@ -26,10 +26,10 @@ Each story was walked end-to-end in WebKit and Chromium at `1440x900` and `390x8
 
 **Scenario:** A Twickenham resident has never seen an osteopath. They are anxious about what happens, what it costs, and whether they need a GP referral.
 
-1. Land on **Home** — calm room photo, short introduction to Lydia, and the two appointment pathways side by side with duration **and fee** (`£200` / `£100`).
-2. Open **Treatments** — compare the sessions in the table (*Best for*, *Duration*, *Fee*, *Includes*, with GP referral and clothing noted cleanly underneath), switch between the two paced tab panes, and read the FAQ with more than one answer open at once.
+1. Land on **Home** — sunlit room photo, short introduction to Lydia, common reasons people visit, and the two appointment pathways side by side with duration **and fee** (`£200` / `£100`) linking directly to `#initial-consultation` and `#follow-up-session`.
+2. Open **Treatments** — compare the sessions in the table (*Best for*, *Duration*, *Fee*, *Includes*, with GP referral, clothing, and card payment noted cleanly underneath), inspect both always-visible paced session breakdowns, and read the 5-item FAQ (including payment & 24-hour rescheduling) with more than one answer open at once.
 3. Read the *How hands-on care feels* gentle methods section (*Soft tissue*, *Mobilisation*, *Everyday support*).
-4. Open **Booking** — choose a slot in the calendar, or fall back to *Send Booking Enquiry* / *Call*.
+4. Open **Booking** — choose a slot in the calendar (or open it in a new tab if slow to load), or fall back to *Send Booking Enquiry* / *Call*.
 
 **Acceptance criteria**
 
@@ -74,7 +74,7 @@ Desktop = `1440x900`, Mobile = `390x844` (tablet `768x1024` and minimum-width `3
 | 1 | Primary navigation | Click each nav link; check active state | ✅ | ✅ | All links resolve; active page shows hairline (desktop) / underline (drawer) | PASS (automated link + active-state checks) |
 | 2 | Mobile drawer | Tap toggler; focus moves into drawer; Escape closes | — | ✅ | Drawer fits viewport, traps focus, closes on Escape/backdrop | PASS (offcanvas fit check, both engines) |
 | 3 | Skip link | First `Tab` press | ✅ | ✅ | Link becomes visible at top-left; Enter jumps to `#main-content` | PASS (focus check) |
-| 4 | Session switcher (Treatments) | Click *Follow-Up Session* tab | ✅ | ✅ | Pane swaps; hidden-pane image decodes on activation | PASS (pill + image-decode check) |
+| 4 | Direct session anchors (Treatments) | Follow Home *Initial* / *Follow-Up* cards to `#initial-consultation` / `#follow-up-session` | ✅ | ✅ | Both sections visible immediately, clear sticky header, images decode cleanly | PASS (anchor clearance + image check) |
 | 5 | Stay-open FAQ (Treatments) | Open two items simultaneously | ✅ | ✅ | Both stay open (no `data-bs-parent`) | PASS (FAQ check) |
 | 6 | Travel tabs, step-free block & map (Visiting) | Switch *Rail & Bus* / *Car & Parking*; confirm `#accessibility` is visible on load; inspect SVG | ✅ | ✅ | Tabs switch; step-free callout always visible; map renders, labels legible | PASS (pill + visibility + zero-sized-SVG check) |
 | 7 | Visit checklist (Booking) | Toggle *Quick visit checklist* | ✅ | ✅ | `.collapse` expands/closes, `aria-expanded` tracks state | PASS (collapse check) |
@@ -86,7 +86,7 @@ Desktop = `1440x900`, Mobile = `390x844` (tablet `768x1024` and minimum-width `3
 | 13 | Windows High Contrast | Emulate `forced-colors: active` | ✅ | ✅ | Card/button/nav borders and focus outlines render in system colours | PASS (emulated media check) |
 | 14 | Reduced motion | Emulate `prefers-reduced-motion: reduce` | ✅ | ✅ | No transforms/transitions; smooth scroll becomes `auto` | PASS (emulated media check) |
 | 15 | Horizontal overflow | Measure at all 4 breakpoints (`1440`, `768`, `390`, `320`) | ✅ | ✅ | `scrollWidth == clientWidth` on every page | PASS (overflow check, both engines) |
-| 16 | Anchor clearance | Load `treatments.html#faq`, `visiting.html#accessibility` | ✅ | ✅ | Target section clears the sticky header (~23px gap, no occlusion) | PASS (clearance check) |
+| 16 | Anchor clearance | Load `treatments.html#follow-up-session`, `treatments.html#faq`, `visiting.html#accessibility` | ✅ | ✅ | Target section clears the sticky header (~23px gap, no occlusion) | PASS (clearance check) |
 | 17 | axe-core WCAG 2.1 A/AA | Audit static + interactive states, both engines | ✅ | ✅ | 0 violations | PASS (`qa:full`) |
 | 18 | Imagery | Inspect every `<img>` / SVG | ✅ | ✅ | No broken images, all `alt` present, no zero-sized SVGs, no `#0d6efd` default-blue leaks | PASS (asset checks, both engines) |
 
@@ -111,7 +111,7 @@ Screenshots of every clinic page (desktop `1440x900`, mobile `390x844`) and the 
 ## 5. Known Limitations & Deliberate Trade-offs
 
 - **Lighthouse runs against a local static-server preview** (no cache headers, single machine) — `lighthouse_qa.mjs` serves the exact site tree and reuses Playwright's Chromium binary. GitHub Pages serves the same assets from a global CDN with long `max-age` values, so production Core Web Vitals should be at least as good. Mobile Performance scores `98–99` due to sub-second LCP/FCP timing variance under Lighthouse's 4× CPU throttling; desktop scores `100`.
-- **`style.css` is intentionally not minified** (Lighthouse's `unminified-css` insight). Readable, commented code is a course requirement; the file is `660` lines / ~17.7 kB.
+- **`style.css` is intentionally not minified** (Lighthouse's `unminified-css` insight). Readable, commented code is a course requirement; the file is `665` lines / ~17.9 kB.
 - **~90% of CDN Bootstrap CSS is unused** (Lighthouse's `unused-css-rules` insight). Inherent to the locked decision to ship unmodified Bootstrap 5.3.9 via CDN rather than a custom build.
 - **Home session cards stack at `4:3` below `576px` (`col-12 col-sm-4`).** Keeping the photo full-width on narrow phones prevents cropping the consultation scenes into tall narrow strips, then switches to a compact side-by-side horizontal card from `576px` upward.
 - **The booking calendar is a third-party embed** (`<iframe>`); its internals are outside axe/overflow/validator reach. The page's own markup, fallback actions, and checklist are fully covered.

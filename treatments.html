@@ -140,117 +140,93 @@
               </table>
             </div>
             <p class="small text-body-secondary mt-2 mb-0">
-              No GP referral required &middot; Wear loose, comfortable clothing for every visit.
+              No GP referral needed &middot; Wear loose clothing &middot; Pay by card on the day.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. Interactive .nav-pills Appointment Switcher -->
-    <section class="py-4 py-lg-5 border-top">
+    <!-- 2. Direct, Anchorable Appointment Details (#initial-consultation & #follow-up-session) -->
+    <section id="appointments" class="py-4 py-lg-5 border-top">
       <div class="container">
-        <ul class="nav nav-pills d-inline-flex flex-wrap gap-1 mb-4" id="appointmentTabs" role="tablist"
-          aria-label="Appointment types">
-          <li class="nav-item" role="none">
-            <button class="nav-link active" id="initial-tab" data-bs-toggle="pill" data-bs-target="#initial-pane"
-              type="button" role="tab" aria-controls="initial-pane" aria-selected="true">
-              Initial Consultation &middot; 90 mins
-            </button>
-          </li>
-          <li class="nav-item" role="none">
-            <button class="nav-link" id="followup-tab" data-bs-toggle="pill" data-bs-target="#followup-pane"
-              type="button" role="tab" aria-controls="followup-pane" aria-selected="false">
-              Follow-Up Session &middot; 45 mins
-            </button>
-          </li>
-        </ul>
-
-        <div class="tab-content" id="appointmentTabsContent">
-          <div class="tab-pane fade show active" id="initial-pane" role="tabpanel" aria-labelledby="initial-tab"
-            tabindex="0">
-            <div class="row align-items-center gy-4 gx-lg-5">
-              <div class="col-lg-5">
-                <div class="ratio ratio-4x3">
-                  <img src="assets/images/initial-assessment-1200.webp"
-                    srcset="assets/images/initial-assessment-640.webp 640w, assets/images/initial-assessment-800.webp 800w, assets/images/initial-assessment-1200.webp 1200w"
-                    sizes="(max-width: 575.98px) calc(100vw - 1.5rem), (max-width: 991.98px) 696px, 441px"
-                    alt="Lydia Selby seated with a small linen notebook talking warmly with a client in a sunlit Twickenham clinic room with a padded plinth behind"
-                    class="img-fluid object-fit-cover rounded-4 shadow-sm border" width="1200" height="900"
-                    fetchpriority="high">
-                </div>
-              </div>
-              <div class="col-lg-7">
-                <span
-                  class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-2">90
-                  mins · £200 · First Visit</span>
-                <h2 class="h3 fw-semibold mb-2">Initial Consultation</h2>
-                <p class="mb-3">
-                  Ninety minutes gives us unpressured space to hear your full story, see how things move comfortably,
-                  and begin gentle hands-on care on the same visit.
-                </p>
-                <ul class="list-group list-group-flush mb-4">
-                  <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">First 25 mins &middot; Listening &amp; background</div>
-                    <div class="text-body-secondary">We talk through what brought you in, your daily routine, and what you would like to feel easier doing.</div>
-                  </li>
-                  <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">Next 15 mins &middot; Gentle movement check</div>
-                    <div class="text-body-secondary">Simple, everyday movements in loose clothing help spot where things feel guarded or stiff.</div>
-                  </li>
-                  <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">Final 50 mins &middot; Hands-on care &amp; plan</div>
-                    <div class="text-body-secondary">Supportive treatment is explained as we go, followed by practical ideas for between visits.</div>
-                  </li>
-                </ul>
-                <div class="d-grid gap-2 d-sm-flex">
-                  <a class="btn btn-accent" href="booking.html">Book Initial Consultation</a>
-                  <a class="btn btn-outline-primary" href="contact.html">Ask a Question First</a>
-                </div>
-              </div>
+        <div id="initial-consultation" class="row align-items-center gy-4 gx-lg-5 pb-4 pb-lg-5">
+          <div class="col-lg-5">
+            <div class="ratio ratio-4x3">
+              <img src="assets/images/initial-assessment-1200.webp"
+                srcset="assets/images/initial-assessment-640.webp 640w, assets/images/initial-assessment-800.webp 800w, assets/images/initial-assessment-1200.webp 1200w"
+                sizes="(max-width: 575.98px) calc(100vw - 1.5rem), (max-width: 991.98px) 696px, 441px"
+                alt="Lydia Selby seated with a small linen notebook talking warmly with a client in a sunlit Twickenham clinic room with a padded plinth behind"
+                class="img-fluid object-fit-cover rounded-4 shadow-sm border" width="1200" height="900"
+                fetchpriority="high">
             </div>
           </div>
+          <div class="col-lg-7">
+            <span
+              class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-2">90
+              mins · £200 · First Visit</span>
+            <h2 class="h3 fw-semibold mb-2">Initial Consultation</h2>
+            <p class="mb-3">
+              Ninety minutes gives us unpressured space to hear your full story, see how things move comfortably,
+              and begin hands-on treatment on the same visit.
+            </p>
+            <ul class="list-group list-group-flush mb-4">
+              <li class="list-group-item px-0 py-2">
+                <div class="fw-semibold text-primary-emphasis">First 25 mins &middot; Listening &amp; background</div>
+                <div class="text-body-secondary">We talk through what brought you in, your daily routine, and what you would like to feel easier doing.</div>
+              </li>
+              <li class="list-group-item px-0 py-2">
+                <div class="fw-semibold text-primary-emphasis">Next 15 mins &middot; Comfortable movement check</div>
+                <div class="text-body-secondary">Simple, everyday movements in loose clothing help spot where things feel guarded or stiff.</div>
+              </li>
+              <li class="list-group-item px-0 py-2">
+                <div class="fw-semibold text-primary-emphasis">Final 50 mins &middot; Hands-on care &amp; plan</div>
+                <div class="text-body-secondary">Supportive treatment is explained as we go, followed by practical ideas for between visits.</div>
+              </li>
+            </ul>
+            <div class="d-grid gap-2 d-sm-flex">
+              <a class="btn btn-accent" href="booking.html">Book Initial Consultation</a>
+              <a class="btn btn-outline-primary" href="contact.html">Ask a Question First</a>
+            </div>
+          </div>
+        </div>
 
-          <div class="tab-pane fade" id="followup-pane" role="tabpanel" aria-labelledby="followup-tab" tabindex="0">
-            <div class="row align-items-center gy-4 gx-lg-5">
-              <div class="col-lg-5">
-                <div class="ratio ratio-4x3">
-                  <img src="assets/images/followup-thoracic-care-1200.webp"
-                    srcset="assets/images/followup-thoracic-care-640.webp 640w, assets/images/followup-thoracic-care-800.webp 800w, assets/images/followup-thoracic-care-1200.webp 1200w"
-                    sizes="(max-width: 575.98px) calc(100vw - 1.5rem), (max-width: 991.98px) 696px, 441px"
-                    alt="Lydia's hands gently working on the upper back and shoulder of a comfortably clothed adult patient lying on a linen-draped plinth"
-                    class="img-fluid object-fit-cover rounded-4 shadow-sm border" width="1200" height="900"
-                    fetchpriority="low" loading="lazy">
-                </div>
-              </div>
-              <div class="col-lg-7">
-                <span
-                  class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-2">45
-                  mins · £100 · Ongoing Care</span>
-                <h2 class="h3 fw-semibold mb-2">Follow-Up Session</h2>
-                <p class="mb-3">
-                  Returning sessions build smoothly on what worked last time, adjusting treatment as your comfort and
-                  movement shift over the weeks.
-                </p>
-                <ul class="list-group list-group-flush mb-4">
-                  <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">First 10 mins &middot; How things have settled</div>
-                    <div class="text-body-secondary">We review what has eased, note anything still tender, and see how your week has been.</div>
-                  </li>
-                  <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">Middle 25 mins &middot; Focused hands-on care</div>
-                    <div class="text-body-secondary">Attentive manual treatment is adjusted to how your body feels on the day.</div>
-                  </li>
-                  <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">Final 10 mins &middot; Everyday adjustments</div>
-                    <div class="text-body-secondary">You leave with realistic posture, breathing, or gentle mobility habits for work and home.</div>
-                  </li>
-                </ul>
-                <div class="d-grid gap-2 d-sm-flex">
-                  <a class="btn btn-accent" href="booking.html">Book Follow-Up Session</a>
-                  <a class="btn btn-outline-primary" href="visiting.html">Visiting Details</a>
-                </div>
-              </div>
+        <div id="follow-up-session" class="row align-items-center gy-4 gx-lg-5 pt-4 pt-lg-5 border-top">
+          <div class="col-lg-5 order-lg-2">
+            <div class="ratio ratio-4x3">
+              <img src="assets/images/followup-thoracic-care-1200.webp"
+                srcset="assets/images/followup-thoracic-care-640.webp 640w, assets/images/followup-thoracic-care-800.webp 800w, assets/images/followup-thoracic-care-1200.webp 1200w"
+                sizes="(max-width: 575.98px) calc(100vw - 1.5rem), (max-width: 991.98px) 696px, 441px"
+                alt="Lydia's hands gently working on the upper back and shoulder of a comfortably clothed adult patient lying on a linen-draped plinth"
+                class="img-fluid object-fit-cover rounded-4 shadow-sm border" width="1200" height="900" loading="lazy">
+            </div>
+          </div>
+          <div class="col-lg-7 order-lg-1">
+            <span
+              class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-2">45
+              mins · £100 · Ongoing Care</span>
+            <h2 class="h3 fw-semibold mb-2">Follow-Up Session</h2>
+            <p class="mb-3">
+              Returning sessions build smoothly on what worked last time, adjusting treatment as your comfort and
+              movement shift over the weeks.
+            </p>
+            <ul class="list-group list-group-flush mb-4">
+              <li class="list-group-item px-0 py-2">
+                <div class="fw-semibold text-primary-emphasis">First 10 mins &middot; How things have settled</div>
+                <div class="text-body-secondary">We review what has eased, note anything still tender, and see how your week has been.</div>
+              </li>
+              <li class="list-group-item px-0 py-2">
+                <div class="fw-semibold text-primary-emphasis">Middle 25 mins &middot; Focused hands-on care</div>
+                <div class="text-body-secondary">Attentive manual treatment is adjusted to how your body feels on the day.</div>
+              </li>
+              <li class="list-group-item px-0 py-2">
+                <div class="fw-semibold text-primary-emphasis">Final 10 mins &middot; Everyday adjustments</div>
+                <div class="text-body-secondary">You leave with realistic posture, breathing, or mobility habits for work and home.</div>
+              </li>
+            </ul>
+            <div class="d-grid gap-2 d-sm-flex">
+              <a class="btn btn-accent" href="booking.html">Book Follow-Up Session</a>
+              <a class="btn btn-outline-primary" href="visiting.html">Visiting Details</a>
             </div>
           </div>
         </div>
@@ -327,6 +303,22 @@
                   <div class="accordion-body">
                     Yes, you are always welcome to bring someone along to wait with you or join you in the consultation
                     room if that helps you feel more relaxed.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faqFive" aria-expanded="false" aria-controls="faqFive">
+                    How do I pay, and what if I need to reschedule?
+                  </button>
+                </h3>
+                <div id="faqFive" class="accordion-collapse collapse">
+                  <div class="accordion-body">
+                    Payment is taken by card or contactless on the day after your session — no upfront deposit is
+                    needed when booking. If your plans change, just get in touch at least 24 hours ahead to move or
+                    cancel free of charge.
                   </div>
                 </div>
               </div>
