@@ -28,7 +28,7 @@ Meadowside Clinic gives local Twickenham and St Margarets residents a calm, plai
 
 - **Lowers first-visit uncertainty:** Explains what happens during a 90-minute Initial Consultation and a 45-minute Follow-Up Session before visitors arrive.
 - **Keeps patient experience front and centre:** Foregrounded comfort, step-free access, and continuous one-to-one practitioner care while keeping GOsC registration and qualifications clear in the background.
-- **Accessible across devices:** Readable `17px` body copy, `>= 44px` touch controls, high-contrast Mineral Teal and Dusty Heather palette, keyboard focus rings, and zero horizontal overflow down to `320px` viewports.
+- **Accessible across devices:** Readable `17px` body copy, `>= 44px` touch controls, high-contrast Mineral Teal and Dusty Rose palette, keyboard focus rings, and zero horizontal overflow down to `320px` viewports.
 
 ---
 
@@ -59,7 +59,7 @@ The site is verified against three visitor journeys, each documented with step-b
 
 Custom properties in `assets/css/style.css` override Bootstrap `--bs-*` root and component tokens using a two-layer architecture:
 
-- **Palette:** Mineral Teal (`#12525E` / `#0C3C45`), Porcelain (`#FAFCFD`), Sea-Glass Mist (`#EAF3F5` / `#F3F8F9`), Warm Linen (`#F5F2ED`), Deep Pine ink (`#14282C`), Slate Muted (`#4A666C`), Dusty Heather accents (`#765770` / `#5B4056`), and Error Brick (`#A62626` on `#FDF4F4`).
+- **Palette:** Mineral Teal (`#12525E` / `#0C3C45`), Porcelain (`#FAFCFD`), Sea-Glass Mist (`#EAF3F5` / `#F3F8F9`), Warm Linen (`#F5F2ED`), Deep Pine ink (`#14282C`), Slate Muted (`#4A666C`), Dusty Rose accents (`#814B62` / `#65374B`), and Error Brick (`#A62626` on `#FDF4F4`).
 - **Typography:** `Literata` (optical serif at weights `400`, `500`, and `600`, plus `400` italic) for display headings and unboxed editorial patient reflections, paired with `Source Sans 3` (`400`, `600`, `700`) at `1.0625rem` (`17px`) for body copy and UI controls.
 
 ---

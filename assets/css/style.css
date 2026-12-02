@@ -2,7 +2,7 @@
    Meadowside Clinic — Bootstrap 5.3 Theme Layer & Editorial Polish
    Palette: 190° Mineral Teal (#12525E / #0C3C45), Porcelain (#FAFCFD),
             Sea-Glass Mist (#EAF3F5 / #F3F8F9), Warm Linen (#F5F2ED),
-            Dusty Heather (#765770 / #5B4056)
+            Dusty Rose (#814B62 / #65374B)
    ========================================================================== */
 
 /* Metric-matched local fallback faces align box metrics before Google Fonts swap in (prevents CLS) */
@@ -47,8 +47,8 @@
   --clinic-mist: #eaf3f5;
   --clinic-mist-soft: #f3f8f9;
   --clinic-linen: #f5f2ed;
-  --clinic-accent: #765770;
-  --clinic-accent-dark: #5b4056;
+  --clinic-accent: #814b62;
+  --clinic-accent-dark: #65374b;
   --clinic-text: #14282c;
   --clinic-muted: #4a666c;
   --clinic-border: #b8ced3;
@@ -355,7 +355,7 @@ main .row:target h2 {
   --bs-btn-focus-shadow-rgb: 18, 82, 94;
 }
 
-/* Dusty Heather booking & enquiry CTA using Bootstrap's --bs-btn-* token API */
+/* Dusty Rose booking & enquiry CTA using Bootstrap's --bs-btn-* token API */
 .btn-accent {
   --bs-btn-color: var(--clinic-porcelain);
   --bs-btn-bg: var(--clinic-accent);
@@ -366,8 +366,8 @@ main .row:target h2 {
   --bs-btn-active-color: #ffffff;
   --bs-btn-active-bg: var(--clinic-accent-dark);
   --bs-btn-active-border-color: var(--clinic-accent-dark);
-  --bs-btn-focus-shadow-rgb: 118, 87, 112;
-  box-shadow: 0 4px 12px rgba(118, 87, 112, 0.16);
+  --bs-btn-focus-shadow-rgb: 129, 75, 98;
+  box-shadow: 0 4px 12px rgba(129, 75, 98, 0.16);
 }
 
 header .navbar .btn-accent.active {
@@ -469,7 +469,7 @@ main aside:target {
   border-color: var(--clinic-primary);
 }
 
-/* Single Dusty Heather border-start accent utility reserved for patient reflection quotes */
+/* Single Dusty Rose border-start accent utility reserved for patient reflection quotes */
 .border-start.border-accent {
   --bs-border-color: var(--clinic-accent);
 }
