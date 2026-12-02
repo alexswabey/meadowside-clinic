@@ -2,7 +2,7 @@
 
 **Live site:** <https://alexswabey.github.io/meadowside-clinic/> *(served from the `main` branch)*
 
-Responsive website for **Meadowside Clinic**, a fictional Twickenham osteopathic clinic led by Lydia Selby, M.Ost. — seven content pages plus a branded `404.html` — built with semantic HTML5, custom CSS variables, and Bootstrap `5.3.9` using zero custom JavaScript.
+Responsive website for **Meadowside Clinic**, a fictional Twickenham osteopathic clinic led by Lydia Selby, M.Ost. — seven clinic pages plus a branded `404.html` (and an unindexed `showcase.html` UI reference linked in the footer) — built with semantic HTML5, custom CSS variables, and Bootstrap `5.3.9` using zero custom JavaScript.
 
 ---
 
@@ -36,9 +36,9 @@ Meadowside Clinic gives local Twickenham and St Margarets residents a calm, plai
 
 - **Global Sticky Header & Mobile Offcanvas Drawer:** Uses Bootstrap `.navbar-expand-lg` and `.offcanvas-lg.offcanvas-end` so desktop navigation stays inline and mobile viewports get an accessible slide-over menu without custom JavaScript, with the tap-to-call number inline in the desktop nav and as a full row in the mobile drawer.
 - **Fee Transparency:** Session fees (£200 initial consultation, £100 follow-up) appear on the home-page session badges, the treatments comparison table, and the booking pre-visit card, so visitors know the cost before they book — added on explicit client request.
-- **Appointment Switcher & Stay-Open FAQ (`treatments.html`):** Bootstrap `.nav-pills` tabs separate **Initial Consultation · 90 mins** from **Follow-Up Session · 45 mins**, paired with a boxed FAQ `.accordion` intentionally omitting `data-bs-parent` so visitors can compare multiple answers simultaneously.
-- **Location Diagram & Step-Free Access Switcher (`visiting.html`):** Pairs a custom line-drawing SVG street diagram (`twickenham-map.svg`) and Google Maps link with `.nav-pills` travel tabs (*Rail & Bus*, *By Car & Parking*, *Step-Free Access*).
-- **Online Booking Hub (`booking.html`):** Embeds a live Koalendar scheduling calendar (`?embed=true` zero-JS `<iframe>`) alongside pre-visit reassurance, direct enquiry/telephone options, and a Bootstrap `.collapse` quick visit checklist.
+- **Appointment Switcher, Stay-Open FAQ & Gentle Methods (`treatments.html`):** Pairs a four-row contrasting comparison table (*Best for*, *Duration*, *Fee*, *Includes*) with `.nav-pills` tabs pacing **Initial Consultation · 90 mins** and **Follow-Up Session · 45 mins**, a boxed FAQ `.accordion` intentionally omitting `data-bs-parent` so visitors can compare multiple answers simultaneously, and a three-card **Gentle methods** overview.
+- **Location Diagram, Travel Tabs & Always-Visible Step-Free Access (`visiting.html`):** Pairs a custom line-drawing SVG street diagram (`twickenham-map.svg`) and Google Maps link with `.nav-pills` travel tabs (*Rail & Bus*, *Car & Parking*) above a permanently visible ground-floor Step-Free Access callout (`#accessibility`).
+- **Online Booking Hub (`booking.html`):** Embeds a live Koalendar scheduling calendar (`?embed=true` zero-JS `<iframe>`) on a calm Porcelain ground alongside a streamlined two-element sidebar: a pre-visit summary card with an integrated Bootstrap `.collapse` quick visit checklist, and direct enquiry/telephone fallback options.
 - **Native Contact Validation & Confirmation Flow (`contact.html` & `thank-you.html`):** Uses HTML5 constraint attributes (`required`, `minlength`, `type="email"`, `inputmode`, `autocomplete`) plus CSS `:user-invalid` styling so inline error hints stay quiet until field blur, routing via `method="get"` to a static `thank-you.html` confirmation page with fictional-practice disclosure.
 
 ---
@@ -58,7 +58,7 @@ The site is verified against three visitor journeys, each documented with step-b
 Custom properties in `assets/css/style.css` override Bootstrap `--bs-*` root and component tokens using a two-layer architecture:
 
 - **Palette:** Mineral Teal (`#12525E` / `#0C3C45`), Porcelain (`#FAFCFD`), Sea-Glass Mist (`#EAF3F5` / `#F3F8F9`), Warm Linen (`#F5F2ED`), Deep Pine ink (`#14282C`), and Rosewood accents (`#8A3C54` / `#6E2C40`).
-- **Typography:** `Literata` (optical serif at weights `400` and `600`) for display headings and patient reflections, paired with `Source Sans 3` (`400`, `600`, `700`) at `1.0625rem` (`17px`) for body copy and UI controls.
+- **Typography:** `Literata` (optical serif at weights `400`, `500`, and `600`, plus `400` italic) for display headings and unboxed editorial patient reflections, paired with `Source Sans 3` (`400`, `600`, `700`) at `1.0625rem` (`17px`) for body copy and UI controls.
 
 ---
 
@@ -101,7 +101,7 @@ Desktop (`1440x900`) and mobile (`390x844`) captures for all eight pages are sto
 
 | Check | Result | Screenshot |
 | --- | --- | --- |
-| W3C Nu HTML Validator (`vnu 26.11.20`) | `0` errors / `0` warnings across all 8 HTML files | [W3C Nu HTML](docs/screenshots/validation/w3c-nu-html.png) |
+| W3C Nu HTML Validator (`vnu 26.11.20`) | `0` errors / `0` warnings across all 9 HTML files (`8` clinic pages + `showcase.html`) | [W3C Nu HTML](docs/screenshots/validation/w3c-nu-html.png) |
 | W3C Jigsaw CSS Validator (`css3svg`, `warning=1`) | `0` errors / `0` warnings on `assets/css/style.css` | [W3C Jigsaw CSS](docs/screenshots/validation/w3c-jigsaw-css.png) |
 | Lighthouse (`13.6.0`) — Home (`index.html`, Desktop) | **100** Performance · **100** Accessibility · **100** Best Practices · **100** SEO | [Lighthouse Desktop](docs/screenshots/validation/lighthouse-index-desktop.png) |
 | Lighthouse (`13.6.0`) — Home (`index.html`, Mobile) | **99** Performance · **100** Accessibility · **100** Best Practices · **100** SEO | [Lighthouse Mobile](docs/screenshots/validation/lighthouse-index-mobile.png) |
