@@ -215,6 +215,12 @@ header .navbar-brand {
   letter-spacing: -0.015em;
 }
 
+@media (max-width: 359.98px) {
+  header .navbar-brand {
+    font-size: 1.05rem;
+  }
+}
+
 header .navbar-toggler {
   min-width: 44px;
   min-height: 44px;
@@ -274,7 +280,28 @@ header .offcanvas-lg {
 }
 
 footer a {
-  text-underline-offset: 0.22rem;
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in oklab, currentColor 45%, transparent);
+}
+
+footer a:hover {
+  text-decoration-color: currentColor;
+}
+
+main a:not(.btn):not(.nav-link) {
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in oklab, currentColor 45%, transparent);
+}
+
+main a:not(.btn):not(.nav-link):hover {
+  text-decoration-color: currentColor;
+}
+
+/* Subtle zero-JS arrival cue when jumping directly to an anchored session row */
+main .row:target h2 {
+  color: var(--clinic-primary);
 }
 
 /* Soft radial daylight glow on primary page openers */
@@ -419,6 +446,10 @@ main aside::before {
   bottom: 0;
   left: 0;
   border-left: 4px solid var(--clinic-primary);
+}
+
+main aside:target {
+  border-color: var(--clinic-primary);
 }
 
 /* Single Rosewood border-start accent utility reserved for patient reflection quotes */
@@ -661,5 +692,29 @@ main form .form-control:user-valid {
   :focus-visible {
     outline: 3px solid Highlight;
     outline-offset: 2px;
+  }
+}
+
+/* Clean print output for clinic directions, maps, and appointment fees */
+@media print {
+  header,
+  footer,
+  .btn,
+  .skip-link,
+  main .nav-pills {
+    display: none;
+  }
+
+  body,
+  .section-hero {
+    background: none;
+    color: var(--clinic-text);
+  }
+
+  .card,
+  main aside,
+  .table-responsive {
+    box-shadow: none;
+    break-inside: avoid;
   }
 }

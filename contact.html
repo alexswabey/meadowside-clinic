@@ -31,10 +31,13 @@
           <img src="assets/images/brand-mark.svg" alt="" width="34" height="34" class="rounded-circle">
           <span>Meadowside Clinic</span>
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#clinicNav"
-          aria-controls="clinicNav" aria-label="Open menu">
-          <span class="navbar-toggler-icon"></span>
-        </button>
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <a class="btn btn-accent px-2 px-sm-3" href="booking.html">Book</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#clinicNav"
+            aria-controls="clinicNav" aria-label="Open menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
         <div class="offcanvas-lg offcanvas-end" tabindex="-1" id="clinicNav" role="group"
           aria-labelledby="clinicNavLabel">
           <div class="offcanvas-header d-lg-none border-bottom">
@@ -141,7 +144,8 @@
                 </div>
                 <div class="form-check form-check-inline">
                   <input class="form-check-input" type="radio" name="reply_preference" id="replyPhone" value="phone">
-                  <label class="form-check-label" for="replyPhone">Phone call</label>
+                  <label class="form-check-label" for="replyPhone">Phone call <span
+                      class="small text-body-secondary">(add your number above)</span></label>
                 </div>
               </fieldset>
 
@@ -219,7 +223,10 @@
     <div class="container">
       <div class="row gy-4 pb-4">
         <div class="col-lg-5">
-          <h2 class="h5 fw-semibold mb-2">Meadowside Clinic</h2>
+          <h2 class="h5 fw-semibold d-flex align-items-center gap-2 mb-2">
+            <img src="assets/images/brand-mark.svg" alt="" width="24" height="24" class="rounded-circle">
+            <span>Meadowside Clinic</span>
+          </h2>
           <p class="mb-2">
             Thoughtful, one-to-one osteopathic care with Lydia Selby, M.Ost. on Twickenham Green.
           </p>
@@ -240,10 +247,12 @@
         </div>
         <div class="col-sm-6 col-lg-4">
           <h2 class="h5 fw-semibold mb-2">Location &amp; Contact</h2>
-          <p class="mb-1">14 The Green, Twickenham TW2 5QA</p>
-          <p class="mb-1">Tel: <a href="tel:+442085550142">020&nbsp;8555&nbsp;0142</a></p>
-          <p class="mb-0">Email: <a
-              href="mailto:enquiries@meadowsideclinic.example">enquiries@meadowsideclinic.example</a></p>
+          <address class="mb-0">
+            <p class="mb-1">14 The Green, Twickenham TW2 5QA</p>
+            <p class="mb-1">Tel: <a href="tel:+442085550142">020&nbsp;8555&nbsp;0142</a></p>
+            <p class="mb-0">Email: <a
+                href="mailto:enquiries@meadowsideclinic.example">enquiries@meadowsideclinic.example</a></p>
+          </address>
         </div>
       </div>
       <div

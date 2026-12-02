@@ -32,10 +32,13 @@
           <img src="assets/images/brand-mark.svg" alt="" width="34" height="34" class="rounded-circle">
           <span>Meadowside Clinic</span>
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#clinicNav"
-          aria-controls="clinicNav" aria-label="Open menu">
-          <span class="navbar-toggler-icon"></span>
-        </button>
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <a class="btn btn-accent px-2 px-sm-3" href="booking.html">Book</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#clinicNav"
+            aria-controls="clinicNav" aria-label="Open menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
         <div class="offcanvas-lg offcanvas-end" tabindex="-1" id="clinicNav" role="group"
           aria-labelledby="clinicNavLabel">
           <div class="offcanvas-header d-lg-none border-bottom">
@@ -524,33 +527,27 @@
             </div>
           </div>
 
-          <!-- Card 2: Interactive Horizontal Media Card (.clinic-card-link + .stretched-link) -->
+          <!-- Card 2: Interactive Media Card (.clinic-card-link + .stretched-link) -->
           <div class="col">
             <div class="card clinic-card-link overflow-hidden h-100 shadow-sm">
-              <div class="row g-0 h-100">
-                <div class="col-12 col-sm-4">
-                  <div class="ratio ratio-4x3 h-100 overflow-hidden">
-                    <img src="assets/images/consultation-conversation-480.webp"
-                      srcset="assets/images/consultation-conversation-480.webp 480w, assets/images/consultation-conversation-960.webp 960w"
-                      sizes="(max-width: 575.98px) calc(100vw - 1.5rem), (max-width: 991.98px) 232px, 150px"
-                      alt="Lydia Selby listening warmly to a client across a small pale-oak table in a sunlit clinic room"
-                      class="object-fit-cover" width="960" height="720" loading="lazy">
-                  </div>
-                </div>
-                <div class="col-12 col-sm-8">
-                  <div class="card-body d-flex flex-column justify-content-center h-100 p-3 p-md-4">
-                    <span
-                      class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle align-self-start mb-2">Interactive
-                      card</span>
-                    <h4 class="h6 card-title fw-semibold mb-2">
-                      <a class="stretched-link text-decoration-none" href="treatments.html"><code>.clinic-card-link</code></a>
-                    </h4>
-                    <p class="small card-text mb-2">
-                      <code>.stretched-link</code> makes the whole card clickable with subtle image zoom &amp; elevation lift.
-                    </p>
-                    <span class="small fw-semibold text-primary">Explore in Treatments &rarr;</span>
-                  </div>
-                </div>
+              <div class="ratio ratio-16x9 overflow-hidden">
+                <img src="assets/images/consultation-conversation-480.webp"
+                  srcset="assets/images/consultation-conversation-480.webp 480w, assets/images/consultation-conversation-960.webp 960w"
+                  sizes="(max-width: 991.98px) calc(100vw - 1.5rem), 360px"
+                  alt="Lydia Selby listening warmly to a client across a small pale-oak table in a sunlit clinic room"
+                  class="object-fit-cover" width="960" height="720" loading="lazy">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <span
+                  class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle align-self-start mb-2">Interactive
+                  card</span>
+                <h4 class="h6 card-title fw-semibold mb-2">
+                  <a class="stretched-link text-decoration-none" href="treatments.html"><code>.clinic-card-link</code></a>
+                </h4>
+                <p class="small card-text mb-2">
+                  <code>.stretched-link</code> makes the whole card clickable with subtle image zoom &amp; elevation lift.
+                </p>
+                <span class="small fw-semibold text-primary mt-auto">Explore in Treatments &rarr;</span>
               </div>
             </div>
           </div>
@@ -1002,7 +999,10 @@
     <div class="container">
       <div class="row gy-4 pb-4">
         <div class="col-lg-5">
-          <h2 class="h5 fw-semibold mb-2">Meadowside Clinic</h2>
+          <h2 class="h5 fw-semibold d-flex align-items-center gap-2 mb-2">
+            <img src="assets/images/brand-mark.svg" alt="" width="24" height="24" class="rounded-circle">
+            <span>Meadowside Clinic</span>
+          </h2>
           <p class="mb-2">
             Thoughtful, one-to-one osteopathic care with Lydia Selby, M.Ost. on Twickenham Green.
           </p>
@@ -1023,10 +1023,12 @@
         </div>
         <div class="col-sm-6 col-lg-4">
           <h2 class="h5 fw-semibold mb-2">Location &amp; Contact</h2>
-          <p class="mb-1">14 The Green, Twickenham TW2 5QA</p>
-          <p class="mb-1">Tel: <a href="tel:+442085550142">020&nbsp;8555&nbsp;0142</a></p>
-          <p class="mb-0">Email: <a
-              href="mailto:enquiries@meadowsideclinic.example">enquiries@meadowsideclinic.example</a></p>
+          <address class="mb-0">
+            <p class="mb-1">14 The Green, Twickenham TW2 5QA</p>
+            <p class="mb-1">Tel: <a href="tel:+442085550142">020&nbsp;8555&nbsp;0142</a></p>
+            <p class="mb-0">Email: <a
+                href="mailto:enquiries@meadowsideclinic.example">enquiries@meadowsideclinic.example</a></p>
+          </address>
         </div>
       </div>
       <div
