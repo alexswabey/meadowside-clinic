@@ -121,8 +121,8 @@
       </div>
     </section>
 
-    <!-- 2. Interactive .nav-pills Travel & Step-Free Access Switcher -->
-    <section id="accessibility" class="py-4 py-lg-5 bg-primary-subtle border-top">
+    <!-- 2. Interactive .nav-pills Travel Switcher + Always-Visible Step-Free Access -->
+    <section class="py-4 py-lg-5 bg-primary-subtle border-top">
       <div class="container">
         <div class="row align-items-end justify-content-between gy-3 mb-4">
           <div class="col-lg-6">
@@ -142,12 +142,6 @@
                 <button class="nav-link" id="car-tab" data-bs-toggle="pill" data-bs-target="#car-pane" type="button"
                   role="tab" aria-controls="car-pane" aria-selected="false">
                   Car &amp; Parking
-                </button>
-              </li>
-              <li class="nav-item" role="none">
-                <button class="nav-link" id="access-tab" data-bs-toggle="pill" data-bs-target="#access-pane"
-                  type="button" role="tab" aria-controls="access-pane" aria-selected="false">
-                  Step-Free
                 </button>
               </li>
             </ul>
@@ -202,31 +196,29 @@
               </div>
             </div>
           </div>
+        </div>
 
-          <div class="tab-pane fade" id="access-pane" role="tabpanel" aria-labelledby="access-tab" tabindex="0">
-            <div class="card shadow-sm">
-              <div class="card-body">
-                <div class="row gy-3 align-items-center">
-                  <div class="col-lg-7">
-                    <h3 class="h5 fw-semibold mb-2">Ground-floor, step-free clinic</h3>
-                    <p class="mb-0">
-                      Both the level pavement entrance and our treatment room are on the ground floor with wide doorways
-                      and no steps — comfortable for buggies, crutches, or anyone preferring step-free entry. Feel free to
-                      mention any seating or arrival preferences when getting in touch.
-                    </p>
-                  </div>
-                  <div class="col-lg-5">
-                    <ul class="list-group list-group-flush small">
-                      <li class="list-group-item px-0 py-2"><strong>Entrance:</strong> Flush threshold from pavement</li>
-                      <li class="list-group-item px-0 py-2"><strong>Interior:</strong> Ground-floor treatment &amp; WC</li>
-                      <li class="list-group-item px-0 py-2"><strong>Buggies &amp; mobility:</strong> Wide clear corridor</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
+        <!-- Always-visible step-free access block (reaches directly via #accessibility without clicking a tab) -->
+        <aside id="accessibility" class="bg-white shadow-sm p-4 mt-4">
+          <div class="row gy-3 align-items-center">
+            <div class="col-lg-7">
+              <span class="small text-uppercase fw-semibold clinic-eyebrow mb-2">Step-free access</span>
+              <h3 class="h5 fw-semibold mb-2">Ground-floor, step-free clinic</h3>
+              <p class="mb-0">
+                Both the level pavement entrance and our treatment room are on the ground floor with wide doorways
+                and no steps — comfortable for buggies, crutches, or anyone preferring step-free entry. Feel free to
+                mention any seating or arrival preferences when getting in touch.
+              </p>
+            </div>
+            <div class="col-lg-5">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item px-0 py-2"><strong>Entrance:</strong> Flush threshold from pavement</li>
+                <li class="list-group-item px-0 py-2"><strong>Interior:</strong> Ground-floor treatment &amp; WC</li>
+                <li class="list-group-item px-0 py-2"><strong>Buggies &amp; mobility:</strong> Wide clear corridor</li>
+              </ul>
             </div>
           </div>
-        </div>
+        </aside>
       </div>
     </section>
 
@@ -246,26 +238,21 @@
           <div class="col-lg-7">
             <span class="small text-uppercase fw-semibold clinic-eyebrow mb-2">Your arrival</span>
             <h2 class="h2 mb-2">What arriving <em>feels like</em></h2>
-            <p class="mb-3">
+            <p class="mb-4">
               Arriving five minutes early is plenty. Step straight off the pavement into a quiet ground-floor reception
               — appointments are spaced generously apart so the waiting area stays peaceful.
             </p>
-            <div class="card shadow-sm mb-4">
-              <div class="card-body">
-                <span class="small text-uppercase fw-semibold clinic-eyebrow mb-3">Patient experience</span>
-                <figure class="border-accent border-start border-4 ps-3 ps-sm-4 mb-0">
-                  <blockquote class="blockquote fs-5 mb-3">
-                    <p class="mb-0">
-                      &ldquo;So easy to find right on The Green, straight through the level doorway with our buggy, and
-                      immediately quiet once you step inside.&rdquo;
-                    </p>
-                  </blockquote>
-                  <figcaption class="blockquote-footer mb-0">
-                    Sam &amp; Ella T., Strawberry Hill <span class="fw-normal">(illustrative patient reflection)</span>
-                  </figcaption>
-                </figure>
-              </div>
-            </div>
+            <figure class="border-accent border-start border-4 ps-3 ps-sm-4 mb-4">
+              <blockquote class="blockquote fs-5 mb-3">
+                <p class="mb-0">
+                  &ldquo;So easy to find right on The Green, straight through the level doorway with our buggy, and
+                  immediately quiet once you step inside.&rdquo;
+                </p>
+              </blockquote>
+              <figcaption class="blockquote-footer mb-0">
+                Sam &amp; Ella T., Strawberry Hill <span class="fw-normal">(illustrative patient reflection)</span>
+              </figcaption>
+            </figure>
             <div class="d-grid gap-2 d-sm-flex">
               <a class="btn btn-secondary" href="booking.html">Book an Appointment</a>
               <a class="btn btn-outline-primary" href="contact.html">Contact Us</a>

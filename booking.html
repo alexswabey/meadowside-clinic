@@ -90,8 +90,8 @@
   </header>
 
   <main id="main-content" class="flex-grow-1 d-flex flex-column">
-    <!-- Balanced 7 / 5 Booking Hub with Pre-Visit Summary & Collapsible Checklist -->
-    <section class="pt-3 pb-4 pt-lg-4 pb-lg-5 section-hero flex-grow-1">
+    <!-- Balanced 7 / 5 Booking Hub with Lean 2-Element Sidebar -->
+    <section class="pt-3 pb-4 pt-lg-4 pb-lg-5 flex-grow-1">
       <div class="container">
         <div class="row gy-4 gx-lg-5 align-items-start">
           <div class="col-lg-7">
@@ -111,8 +111,8 @@
           </div>
 
           <div class="col-lg-5">
-            <!-- Pre-visit summary card -->
-            <div class="card shadow-sm mb-3">
+            <!-- Element 1: Pre-visit summary card + integrated .collapse checklist -->
+            <div class="card shadow-sm mb-4">
               <h2 class="card-header h6 bg-primary-subtle fw-semibold mb-0">Before you arrange a time</h2>
               <ul class="list-group list-group-flush small">
                 <li class="list-group-item">
@@ -129,13 +129,32 @@
                   follow-up.
                 </li>
               </ul>
-              <div class="card-footer bg-transparent small d-flex flex-wrap gap-3">
-                <a class="fw-semibold" href="treatments.html">Compare sessions &rarr;</a>
-                <a class="fw-semibold" href="visiting.html">Map &amp; directions &rarr;</a>
+              <div class="card-footer bg-transparent small">
+                <div class="d-flex flex-wrap gap-3 mb-2">
+                  <a class="fw-semibold" href="treatments.html">Compare sessions &rarr;</a>
+                  <a class="fw-semibold" href="visiting.html">Map &amp; directions &rarr;</a>
+                </div>
+                <div class="border-top pt-2">
+                  <!-- Standalone Bootstrap .collapse toggle integrated quietly inside the pre-visit card -->
+                  <button
+                    class="btn btn-link px-0 py-2 fw-semibold text-primary-emphasis link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                    type="button" data-bs-toggle="collapse" data-bs-target="#visitChecklist" aria-expanded="false"
+                    aria-controls="visitChecklist">
+                    Quick visit checklist &darr;
+                  </button>
+                  <div class="collapse" id="visitChecklist">
+                    <ul class="list-unstyled mb-0 pt-1 d-flex flex-column gap-2">
+                      <li><strong>1. Arrive calmly:</strong> 5 minutes ahead is plenty; quiet ground-floor seating waits inside.</li>
+                      <li><strong>2. What to wear:</strong> Loose, comfortable clothing (joggers, leggings, or a soft T-shirt).</li>
+                      <li><strong>3. Company welcome:</strong> Feel free to bring a partner, friend, or family member along.</li>
+                    </ul>
+                  </div>
+                </div>
               </div>
             </div>
 
-            <aside class="bg-body-tertiary shadow-sm p-3 p-sm-4 mb-3">
+            <!-- Element 2: Direct message or telephone fallback -->
+            <aside class="bg-body-tertiary shadow-sm p-3 p-sm-4">
               <h2 class="h5 fw-semibold mb-2">Prefer to arrange by message or phone?</h2>
               <p class="small mb-3">
                 If you have questions before booking or cannot see a suitable slot, Lydia is happy to help directly —
@@ -146,42 +165,6 @@
                 <a class="btn btn-outline-primary" href="tel:+442085550142">Call&nbsp;020&nbsp;8555&nbsp;0142</a>
               </div>
             </aside>
-
-            <div class="card shadow-sm mb-3">
-              <div class="card-body">
-                <span class="small text-uppercase fw-semibold clinic-eyebrow mb-2">Patient experience</span>
-                <figure class="border-accent border-start border-4 ps-3 mb-0">
-                  <blockquote class="blockquote fs-6 mb-3">
-                    <p class="mb-0">
-                      &ldquo;Booking online took two minutes, and when I emailed a quick question beforehand Lydia got
-                      back to me the same day. There was zero pressure at any point.&rdquo;
-                    </p>
-                  </blockquote>
-                  <figcaption class="blockquote-footer mb-0">
-                    Priya S., Twickenham <span class="fw-normal">(illustrative patient reflection)</span>
-                  </figcaption>
-                </figure>
-              </div>
-            </div>
-
-            <!-- Standalone Bootstrap .collapse toggle (zero custom JS) -->
-            <div>
-              <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
-                data-bs-target="#visitChecklist" aria-expanded="false" aria-controls="visitChecklist">
-                Quick visit checklist &darr;
-              </button>
-              <div class="collapse mt-2" id="visitChecklist">
-                <div class="card bg-primary-subtle small shadow-sm">
-                  <div class="card-body">
-                    <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
-                      <li><strong>1. Arrive calmly:</strong> 5 minutes ahead is plenty; quiet ground-floor seating waits inside.</li>
-                      <li><strong>2. What to wear:</strong> Loose, comfortable clothing (joggers, leggings, or a soft T-shirt).</li>
-                      <li><strong>3. Company welcome:</strong> Feel free to bring a partner, friend, or family member along.</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
