@@ -81,7 +81,7 @@
                 </a>
               </li>
               <li class="nav-item mt-3 mt-lg-0 ms-lg-3 d-grid d-lg-block">
-                <a class="btn btn-secondary" href="booking.html">Book an Appointment</a>
+                <a class="btn btn-accent" href="booking.html">Book an Appointment</a>
               </li>
             </ul>
           </div>
@@ -103,7 +103,7 @@
               properties and editorial serif typography with Bootstrap&nbsp;5.3.9 components and zero custom JavaScript.
             </p>
             <div class="d-flex flex-wrap gap-2">
-              <a class="btn btn-secondary" href="#creative-template">Creative template &darr;</a>
+              <a class="btn btn-accent" href="#creative-template">Creative template &darr;</a>
               <a class="btn btn-primary" href="#bootstrap-components">Bootstrap components &darr;</a>
               <a class="btn btn-outline-primary" href="#forms-validation">Tables &amp; forms &darr;</a>
               <a class="btn btn-outline-primary" href="#motion-craft">Animations &amp; craft &darr;</a>
@@ -128,9 +128,9 @@
                   <code>style.css</code>
                 </li>
                 <li class="list-group-item">
-                  <strong>Custom classes:</strong> <code>6</code> helpers (<code>.section-hero</code>,
-                  <code>.clinic-eyebrow</code>, <code>.clinic-card-link</code>, <code>.border-accent</code>,
-                  <code>.clinic-error-hint</code>, <code>.skip-link</code>)
+                  <strong>Custom classes:</strong> <code>7</code> helpers (<code>.section-hero</code>,
+                  <code>.btn-accent</code>, <code>.clinic-eyebrow</code>, <code>.clinic-card-link</code>,
+                  <code>.border-accent</code>, <code>.clinic-error-hint</code>, <code>.skip-link</code>)
                 </li>
                 <li class="list-group-item">
                   <strong>Accessibility:</strong> WCAG 2.1 AA+ contrast, 44px touch targets, <code>:focus-visible</code>
@@ -195,7 +195,7 @@
                 </svg>
                 <h3 class="h6 fw-semibold mb-1">Rosewood</h3>
                 <p class="small text-body-secondary mb-1"><code>#8A3C54</code> · <code>--clinic-accent</code></p>
-                <p class="small mb-0">Booking CTAs (<code>.btn-secondary</code>), focus rings, quote stripe.</p>
+                <p class="small mb-0">Booking CTAs (<code>.btn-accent</code>), focus rings, quote stripe.</p>
               </div>
             </div>
           </div>
@@ -453,13 +453,14 @@
                   <code>.d-grid.gap-2.d-sm-flex</code> so actions stack full-width on narrow phones.
                 </p>
                 <div class="d-grid gap-2 d-sm-flex flex-wrap">
-                  <a class="btn btn-secondary btn-lg" href="booking.html">Primary CTA (.btn-secondary.btn-lg)</a>
+                  <a class="btn btn-accent btn-lg" href="booking.html">Booking CTA (.btn-accent.btn-lg)</a>
                   <button type="button" class="btn btn-primary">Utility (.btn-primary)</button>
                   <button type="button" class="btn btn-outline-primary">Secondary (.btn-outline-primary)</button>
                 </div>
                 <p class="small text-body-secondary mb-0 mt-auto">
-                  Note: <code>.btn-secondary</code> is mapped to Rosewood exclusively for booking &amp; enquiry submits;
-                  <code>.btn-primary</code> serves return &amp; utility navigation.
+                  <code>.btn-accent</code> maps Rosewood onto Bootstrap&rsquo;s <code>--bs-btn-*</code> token API for
+                  booking &amp; enquiry submits, keeping <code>.btn-primary</code> and <code>.btn-outline-primary</code>
+                  aligned with Mineral Teal.
                 </p>
               </div>
             </div>
@@ -820,7 +821,7 @@
                   </fieldset>
 
                   <div class="d-grid gap-2 d-sm-flex">
-                    <button type="submit" class="btn btn-secondary">Test GET Submit</button>
+                    <button type="submit" class="btn btn-accent">Test GET Submit</button>
                     <a class="btn btn-outline-primary" href="contact.html">View live Contact form</a>
                   </div>
                 </form>
@@ -861,7 +862,7 @@
                 </li>
                 <li class="list-group-item">
                   <strong>Button micro-lift &amp; active halo:</strong> Buttons lift <code>translateY(-1px)</code> on
-                  hover with <code>0.25s</code> fill transitions; when on Booking, <code>.btn-secondary.active</code>
+                  hover with <code>0.25s</code> fill transitions; when on Booking, <code>.btn-accent.active</code>
                   adds a Porcelain-to-Rosewood double outline ring.
                 </li>
                 <li class="list-group-item">
@@ -879,7 +880,7 @@
               <div class="card-footer bg-transparent d-flex flex-wrap align-items-center justify-content-between gap-2">
                 <span class="small text-body-secondary">Hover top nav links or test lift buttons:</span>
                 <div class="d-flex flex-wrap gap-2">
-                  <a class="btn btn-secondary" href="#main-content">Back to top &uarr;</a>
+                  <a class="btn btn-accent" href="#main-content">Back to top &uarr;</a>
                   <a class="btn btn-outline-primary" href="booking.html">Active CTA halo demo &rarr;</a>
                 </div>
               </div>

@@ -281,11 +281,11 @@ footer a {
 }
 
 /* ==========================================================================
-   Bootstrap 5 Component Overrides (Layer 2 — .btn-primary/.btn-secondary/etc.)
+   Bootstrap 5 Component Overrides (Layer 2 — .btn-primary/.btn-accent/etc.)
    ========================================================================== */
 
 .btn-primary,
-.btn-secondary,
+.btn-accent,
 .btn-outline-primary {
   min-height: 44px;
   display: inline-flex;
@@ -323,8 +323,8 @@ footer a {
   --bs-btn-focus-shadow-rgb: 18, 82, 94;
 }
 
-/* Rosewood primary CTA mapped directly onto Bootstrap .btn-secondary */
-.btn-secondary {
+/* Rosewood booking & enquiry CTA using Bootstrap's --bs-btn-* token API */
+.btn-accent {
   --bs-btn-color: var(--clinic-porcelain);
   --bs-btn-bg: var(--clinic-accent);
   --bs-btn-border-color: var(--clinic-accent);
@@ -338,7 +338,7 @@ footer a {
   box-shadow: 0 4px 12px rgba(138, 60, 84, 0.16);
 }
 
-header .navbar .btn-secondary.active {
+header .navbar .btn-accent.active {
   box-shadow: 0 0 0 2px var(--clinic-porcelain), 0 0 0 4px var(--clinic-accent);
 }
 
@@ -593,7 +593,7 @@ main form .form-control:user-valid {
 
 @media (prefers-reduced-motion: no-preference) {
   .btn-primary,
-  .btn-secondary,
+  .btn-accent,
   .btn-outline-primary,
   .clinic-card-link,
   header .nav-link::after {
@@ -605,7 +605,7 @@ main form .form-control:user-valid {
   }
 
   .btn-primary:hover,
-  .btn-secondary:hover,
+  .btn-accent:hover,
   .btn-outline-primary:hover {
     transform: translateY(-1px);
   }
