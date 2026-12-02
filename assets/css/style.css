@@ -678,6 +678,15 @@ main form .form-control:user-valid {
   }
 }
 
+.modal {
+  --bs-modal-bg: var(--clinic-porcelain);
+  --bs-modal-border-color: var(--clinic-surface-border);
+  --bs-modal-border-radius: var(--bs-border-radius-xl);
+  --bs-modal-header-border-color: var(--clinic-surface-border);
+  --bs-modal-footer-border-color: var(--clinic-surface-border);
+  --bs-modal-box-shadow: 0 24px 56px rgba(20, 40, 44, 0.22);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -687,6 +696,7 @@ main form .form-control:user-valid {
 @media (forced-colors: active) {
   .btn,
   .card,
+  .modal-content,
   aside,
   main .nav-pills,
   header .navbar,
@@ -717,6 +727,7 @@ main form .form-control:user-valid {
   header,
   footer,
   .btn,
+  .modal,
   .skip-link,
   main .nav-pills {
     display: none;
