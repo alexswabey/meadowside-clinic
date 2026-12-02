@@ -236,11 +236,11 @@
               <div class="card-body">
                 <svg viewBox="0 0 240 64" width="240" height="64" class="w-100 h-auto rounded-3 border mb-3"
                   aria-hidden="true">
-                  <rect width="240" height="64" fill="#385257"></rect>
+                  <rect width="240" height="64" fill="#4a666c"></rect>
                 </svg>
                 <h3 class="h6 fw-semibold mb-1">Slate Muted</h3>
-                <p class="small text-body-secondary mb-1"><code>#385257</code> · <code>--clinic-muted</code></p>
-                <p class="small mb-0">Secondary descriptions, captions, and footer metadata.</p>
+                <p class="small text-body-secondary mb-1"><code>#4A666C</code> · <code>--clinic-muted</code></p>
+                <p class="small mb-0">Secondary captions &amp; metadata (5.9:1 on Porcelain, 5.4:1 on Mist/Linen).</p>
               </div>
             </div>
           </div>
@@ -250,11 +250,11 @@
               <div class="card-body">
                 <svg viewBox="0 0 240 64" width="240" height="64" class="w-100 h-auto rounded-3 border mb-3"
                   aria-hidden="true">
-                  <rect width="240" height="64" fill="#b8ced3"></rect>
+                  <rect width="240" height="64" fill="#557880"></rect>
                 </svg>
-                <h3 class="h6 fw-semibold mb-1">Cool &amp; Mixed Borders</h3>
-                <p class="small text-body-secondary mb-1"><code>#B8CED3</code> / <code>color-mix()</code></p>
-                <p class="small mb-0"><code>--clinic-surface-border</code> frames cards, tables &amp; inputs.</p>
+                <h3 class="h6 fw-semibold mb-1">UI &amp; Surface Borders</h3>
+                <p class="small text-body-secondary mb-1"><code>#557880</code> / <code>color-mix()</code></p>
+                <p class="small mb-0"><code>--clinic-border-ui</code> (&ge; 4.6:1 inputs) &amp; OKLab card frames.</p>
               </div>
             </div>
           </div>
@@ -264,11 +264,11 @@
               <div class="card-body">
                 <svg viewBox="0 0 240 64" width="240" height="64" class="w-100 h-auto rounded-3 border mb-3"
                   aria-hidden="true">
-                  <rect width="240" height="64" fill="#9e243b"></rect>
+                  <rect width="240" height="64" fill="#a62626"></rect>
                 </svg>
-                <h3 class="h6 fw-semibold mb-1">Error Crimson</h3>
-                <p class="small text-body-secondary mb-1"><code>#9E243B</code> on <code>#FDF3F5</code></p>
-                <p class="small mb-0">CSS <code>:user-invalid</code> borders and field error hints.</p>
+                <h3 class="h6 fw-semibold mb-1">Error Brick</h3>
+                <p class="small text-body-secondary mb-1"><code>#A62626</code> on <code>#FDF4F4</code></p>
+                <p class="small mb-0">Warmer brick red separates <code>:user-invalid</code> errors from Rosewood CTAs.</p>
               </div>
             </div>
           </div>
@@ -320,6 +320,62 @@
             </div>
           </div>
         </div>
+
+        <!-- CSS Custom Property Map (clinic tokens to Bootstrap tokens) -->
+        <div class="mt-4 pt-2">
+          <h3 class="h5 fw-semibold mb-2">CSS token architecture (<code>--clinic-*</code> &rarr; <code>--bs-*</code>)</h3>
+          <p class="small text-body-secondary mb-3">
+            Semantic tokens declared in <code>:root</code> feed Bootstrap&rsquo;s built-in <code>--bs-*</code> variables so stock
+            components adopt the clinic palette automatically.
+          </p>
+          <div class="table-responsive rounded-4 border bg-white shadow-sm">
+            <table class="table align-middle mb-0 small">
+              <caption class="visually-hidden">
+                Mapping of semantic --clinic-* custom properties to Bootstrap --bs-* overrides and component roles
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col" class="py-2 px-3">Clinic token &amp; value</th>
+                  <th scope="col" class="py-2 px-3">Bootstrap override / component role</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" class="py-2 px-3"><code>--clinic-primary</code> (<code>#12525E</code>) / <code>--clinic-primary-dark</code> (<code>#0C3C45</code>)</th>
+                  <td class="py-2 px-3"><code>--bs-primary</code>, <code>--bs-link-color</code>, <code>--bs-primary-text-emphasis</code>, <code>--bs-link-hover-color</code></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2 px-3"><code>--clinic-accent</code> (<code>#8A3C54</code>) / <code>--clinic-accent-dark</code> (<code>#6E2C40</code>)</th>
+                  <td class="py-2 px-3"><code>.btn-accent</code> (<code>--bs-btn-*</code>), <code>.border-accent</code>, <code>:focus-visible</code>, <code>--bs-code-color</code></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2 px-3"><code>--clinic-porcelain</code> (<code>#FAFCFD</code>) / <code>--clinic-linen</code> (<code>#F5F2ED</code>)</th>
+                  <td class="py-2 px-3"><code>--bs-body-bg</code> (Porcelain ground) &amp; <code>--bs-tertiary-bg</code> (Warm Linen bands)</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2 px-3"><code>--clinic-mist</code> (<code>#EAF3F5</code>) / <code>--clinic-mist-soft</code> (<code>#F3F8F9</code>)</th>
+                  <td class="py-2 px-3"><code>--bs-primary-bg-subtle</code>, footer, table headers &amp; accordion active fill</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2 px-3"><code>--clinic-text</code> (<code>#14282C</code>) / <code>--clinic-muted</code> (<code>#4A666C</code>)</th>
+                  <td class="py-2 px-3"><code>--bs-body-color</code> (14.9:1 ink) &amp; <code>--bs-secondary-color</code> (5.9:1 muted copy)</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2 px-3"><code>--clinic-border</code> (<code>#B8CED3</code>), <code>--clinic-border-warm</code> (<code>#DDD5C9</code>) &amp; <code>--clinic-surface-border</code></th>
+                  <td class="py-2 px-3"><code>--bs-primary-border-subtle</code> &amp; <code>--bs-border-color</code> (18% Teal OKLab mix on cards/tables)</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2 px-3"><code>--clinic-border-ui</code> (<code>#557880</code>)</th>
+                  <td class="py-2 px-3">WCAG &ge; 4.6:1 boundaries on <code>.form-control</code>, <code>.form-check-input</code> &amp; <code>.navbar-toggler</code></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2 px-3 border-bottom-0"><code>--clinic-error</code> (<code>#A62626</code>), <code>--clinic-error-bg</code> (<code>#FDF4F4</code>) &amp; <code>--clinic-ease</code></th>
+                  <td class="py-2 px-3 border-bottom-0"><code>:user-invalid</code> validation styling &amp; shared <code>cubic-bezier(0.16, 1, 0.3, 1)</code> motion curve</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -358,8 +414,10 @@
                     Lead copy spans its container without a 65ch width lock, introducing key sections cleanly.
                   </p>
                   <p class="mb-0">
-                    Body copy runs at <code>1.0625rem</code> (<code>17px</code>, <code>1.65</code> line height) and is
-                    capped at <code>max-width: 65ch</code> with <code>text-wrap: pretty</code> for comfortable reading.
+                    Body copy runs at <code>1.0625rem</code> (<code>17px</code>, <code>1.65</code> line height), caps at
+                    <code>max-width: 65ch</code> with <code>text-wrap: pretty</code>, and styles
+                    <a href="#motion-craft">inline editorial links</a> with a <code>0.22em</code> underline offset and
+                    translucent <code>color-mix()</code> rule that deepens on hover.
                   </p>
                 </div>
 
@@ -402,8 +460,9 @@
                     (avoiding orphans); body copy and quotes use <code>text-wrap: pretty</code>.
                   </li>
                   <li class="list-group-item">
-                    <strong>Header typography reset:</strong> UI eyebrows, card headers, and accordion triggers switch back
-                    from serif inheritance to <code>Source Sans 3</code>.
+                    <strong>Header typography &amp; brand unity:</strong> <code>.navbar-brand</code> adopts
+                    <code>Literata</code> to echo page headings and the footer wordmark, while eyebrows, card headers,
+                    and accordion triggers switch back to <code>Source Sans 3</code>.
                   </li>
                 </ul>
               </div>
@@ -492,9 +551,11 @@
                   <div class="small fw-semibold mb-1">Global Navigation (<code>.sticky-top</code> +
                     <code>.offcanvas-lg.offcanvas-end</code>)</div>
                   <p class="small text-body-secondary mb-0">
-                    The sticky header above renders on every page: inline desktop links with CSS <code>scaleX</code>
-                    underlines collapse below <code>992px</code> into a right-hand Bootstrap offcanvas drawer with a
-                    <code>44px</code> toggler and tap-to-call row.
+                    Sticky header pairs a <code>Literata</code> serif wordmark with CSS <code>scaleX</code> underlines,
+                    single-row padding tuning at <code>992px&ndash;1199px</code>, a compact mobile <code>Book</code>
+                    button below <code>992px</code> (omitted on Booking), and a capped <code>min(19rem, 82vw)</code>
+                    offcanvas drawer &mdash; bookended by the footer&rsquo;s <code>brand-mark.svg</code> and semantic
+                    <code>&lt;address&gt;</code>.
                   </p>
                 </div>
               </div>
@@ -518,7 +579,8 @@
                   <strong>Mobile step-down:</strong> Compacted smoothly to <code>20px</code> below <code>576px</code>.
                 </li>
                 <li class="list-group-item">
-                  <strong>Where used:</strong> About, Booking &amp; Contact sidebars.
+                  <strong>Where used:</strong> About, Booking (with integrated <code>.collapse</code> checklist),
+                  Contact &amp; Thank You.
                 </li>
               </ul>
               <div class="card-footer bg-transparent small">
@@ -562,10 +624,41 @@
                 rounded corners stay crisp without curved &ldquo;horns&rdquo;.
               </p>
               <p class="small text-body-secondary mb-0">
-                Using a real border rather than <code>box-shadow</code> ensures the stripe survives Windows Forced Colors
-                Mode (seen on About, Visiting, Booking, Contact &amp; Thank You).
+                Asides stay flat and shadow-free across all pages (reserving white + <code>shadow-sm</code> for
+                <code>.card</code>), and using a real border ensures the stripe survives Forced Colors Mode.
               </p>
             </aside>
+          </div>
+        </div>
+
+        <!-- Unboxed Editorial 2x2 Grid Pattern -->
+        <div class="mt-4 pt-3 border-top border-primary-subtle">
+          <div class="mb-3">
+            <h3 class="h5 fw-semibold mb-1">Unboxed typographic grid (<code>.border-top.pt-3</code>)</h3>
+            <p class="small text-body-secondary mb-0">
+              Used for <em>Common reasons people visit</em> on <a href="index.html">Home</a> to prevent &ldquo;carditis&rdquo;
+              when listing scannable topics directly on a surface band.
+            </p>
+          </div>
+          <div class="row row-cols-1 row-cols-md-2 g-4">
+            <div class="col">
+              <div class="border-top border-primary-subtle pt-3">
+                <h4 class="h6 fw-semibold mb-1">Calm breathing room without heavy boxes</h4>
+                <p class="small text-body-secondary mb-0">
+                  A single top hairline structures parallel topics while letting the Sea-Glass Mist or Warm Linen ground
+                  carry the section rhythm.
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="border-top border-primary-subtle pt-3">
+                <h4 class="h6 fw-semibold mb-1">Reserved elevation for cards &amp; actions</h4>
+                <p class="small text-body-secondary mb-0">
+                  Keeping purely informational lists unboxed lets elevated white <code>.card.shadow-sm</code> blocks and
+                  Rosewood booking CTAs stand out clearly.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -729,10 +822,12 @@
         <div class="row gy-4 gx-lg-5 align-items-start">
           <!-- Live Table Specimen = Component-to-Page Directory -->
           <div class="col-lg-6">
-            <h3 class="h5 fw-semibold mb-2"><code>.table-responsive</code> &amp; <code>.table-hover</code></h3>
+            <h3 class="h5 fw-semibold mb-2"><code>.table-responsive</code> &amp; component directory</h3>
             <p class="small text-body-secondary mb-3">
-              Styled with Mist column headers, rounded outer corners inside a <code>.rounded-4.border</code> wrapper, and
-              accessible <code>&lt;caption&gt;</code> / <code>scope</code> attributes. Below is where each feature lives:
+              Mist column headers inside a <code>.rounded-4.border</code> wrapper with accessible
+              <code>&lt;caption&gt;</code> and <code>scope</code> attributes. On <a href="treatments.html">Treatments</a>,
+              <code>.table-hover</code> is intentionally omitted on static rows while column headers link directly to
+              <code>#initial-consultation</code> and <code>#follow-up-session</code>.
             </p>
             <div class="table-responsive rounded-4 border bg-white shadow-sm">
               <table class="table table-hover align-middle mb-0 small">
@@ -747,23 +842,31 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <th scope="row" class="py-2 px-3">Sticky navbar &amp; offcanvas</th>
-                    <td class="py-2 px-3">All 8 clinic pages (+ showcase)</td>
+                    <th scope="row" class="py-2 px-3">Sticky navbar, mobile <code>Book</code> &amp; offcanvas</th>
+                    <td class="py-2 px-3">All 8 clinic pages (+ showcase; mobile CTA omitted on Booking)</td>
                   </tr>
                   <tr>
-                    <th scope="row" class="py-2 px-3"><code>.clinic-card-link</code> + <code>.stretched-link</code></th>
+                    <th scope="row" class="py-2 px-3"><code>.clinic-card-link</code> &amp; unboxed 2&times;2 grid</th>
                     <td class="py-2 px-3"><a href="index.html">Home</a></td>
                   </tr>
                   <tr>
-                    <th scope="row" class="py-2 px-3">3-col cards &amp; <code>&lt;aside&gt;</code> split</th>
-                    <td class="py-2 px-3"><a href="about.html">About</a>, <a href="treatments.html">Treatments</a></td>
+                    <th scope="row" class="py-2 px-3">Open editorial quotes (<code>.border-accent</code>)</th>
+                    <td class="py-2 px-3"><a href="index.html">Home</a>, <a href="about.html">About</a>, <a href="treatments.html">Treatments</a>, <a href="visiting.html">Visiting</a>, <a href="contact.html">Contact</a></td>
                   </tr>
                   <tr>
-                    <th scope="row" class="py-2 px-3"><code>.table</code>, <code>.nav-pills</code> &amp; <code>.accordion</code></th>
-                    <td class="py-2 px-3"><a href="treatments.html">Treatments</a>, <a href="visiting.html">Visiting</a></td>
+                    <th scope="row" class="py-2 px-3">Comparison <code>.table</code>, anchor links &amp; <code>.accordion</code></th>
+                    <td class="py-2 px-3"><a href="treatments.html">Treatments</a></td>
                   </tr>
                   <tr>
-                    <th scope="row" class="py-2 px-3">Koalendar <code>&lt;iframe&gt;</code> &amp; <code>.collapse</code></th>
+                    <th scope="row" class="py-2 px-3"><code>.nav-pills</code> travel tabs &amp; custom SVG map</th>
+                    <td class="py-2 px-3"><a href="visiting.html">Visiting</a></td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-2 px-3">Flat <code>&lt;aside&gt;</code> callouts &amp; <code>:target</code> cues</th>
+                    <td class="py-2 px-3"><a href="about.html">About</a>, <a href="visiting.html">Visiting</a>, <a href="booking.html">Booking</a>, <a href="contact.html">Contact</a>, <a href="thank-you.html">Thank You</a></td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-2 px-3">Koalendar <code>&lt;iframe&gt;</code>, new-tab fallback &amp; <code>.collapse</code></th>
                     <td class="py-2 px-3"><a href="booking.html">Book an Appointment</a></td>
                   </tr>
                   <tr>
@@ -779,8 +882,8 @@
           <div class="col-lg-6">
             <h3 class="h5 fw-semibold mb-2">Stacked form &amp; post-interaction <code>:user-invalid</code></h3>
             <p class="small text-body-secondary mb-3">
-              Clear and blur an empty required input below to inspect live Crimson <code>:user-invalid</code> borders and
-              <code>.clinic-error-hint</code> feedback (no hidden error IDs in <code>aria-describedby</code>).
+              Clear and blur an empty required input below to inspect live brick-red <code>:user-invalid</code> borders
+              and <code>.clinic-error-hint</code> feedback (no hidden error IDs in <code>aria-describedby</code>).
             </p>
             <div class="card shadow-sm">
               <div class="card-body">
@@ -869,9 +972,10 @@
                   <code>.overflow-hidden</code>.
                 </li>
                 <li class="list-group-item">
-                  <strong>Smooth anchor scrolling:</strong> <code>html { scroll-behavior: smooth; }</code> glides
-                  in-page jumps while <code>scroll-padding-top: 5.25rem</code> stops targeted headings clear beneath the
-                  sticky header.
+                  <strong>Smooth anchor scrolling &amp; <code>:target</code> cues:</strong>
+                  <code>scroll-behavior: smooth</code> + <code>scroll-padding-top: 5.25rem</code> stop headings clear
+                  beneath the sticky header, while zero-JS <code>:target</code> rules tint jumped <code>&lt;aside&gt;</code>
+                  panels and add a Rosewood accent bar to targeted session rows.
                 </li>
               </ul>
               <div class="card-footer bg-transparent d-flex flex-wrap align-items-center justify-content-between gap-2">
@@ -897,8 +1001,9 @@
                 </li>
                 <li class="list-group-item">
                   <strong>Windows Forced Colors Mode:</strong> <code>@media (forced-colors: active)</code> adds explicit
-                  <code>CanvasText</code> borders to buttons, cards, <code>&lt;aside&gt;</code>, pills, header, and
-                  footer, converts focus rings to <code>Highlight</code>, and hides decorative eyebrow hairlines.
+                  <code>CanvasText</code> borders to buttons, cards, <code>&lt;aside&gt;</code>, pills (plus active-tab
+                  emphasis), header, and footer, converts focus rings to <code>Highlight</code>, and hides decorative
+                  eyebrow hairlines.
                 </li>
                 <li class="list-group-item">
                   <strong>Keyboard-only focus rings:</strong> <code>:focus-visible</code> renders a crisp
@@ -911,9 +1016,9 @@
                   <code>44px</code> tall (accordion headers <code>48px</code>).
                 </li>
                 <li class="list-group-item">
-                  <strong>Bootstrap native transitions:</strong> Tabs use <code>.fade</code> opacity cross-fades,
-                  accordions animate height alongside custom Mineral Teal SVG chevrons, and mobile menus slide in via
-                  <code>.offcanvas-lg</code>.
+                  <strong>Print stylesheet (<code>@media print</code>):</strong> Hides navigation chrome, buttons, and
+                  interactive iframes, expands hidden <code>.collapse</code> panels, and prevents awkward page breaks
+                  inside cards and asides.
                 </li>
               </ul>
             </div>
@@ -937,8 +1042,8 @@
                     strip side borders, keeping rounded corners even.
                   </li>
                   <li>
-                    <strong>Corner-clipped aside stripes:</strong> <code>overflow: hidden</code> plus a
-                    <code>::before</code> border eliminates curved corner &ldquo;horns&rdquo;.
+                    <strong>Editorial link underlines:</strong> Prose and footer links use <code>text-underline-offset: 0.22em</code>
+                    with translucent <code>color-mix()</code> underlines that deepen smoothly on hover.
                   </li>
                 </ul>
               </div>
@@ -955,8 +1060,9 @@
                     (<code>&ge; 16px</code>) to stop Safari zooming in when tapping fields.
                   </li>
                   <li>
-                    <strong>Responsive phone formatting:</strong> Navbar telephone numbers use non-breaking spaces
-                    (<code>020&nbsp;8555&nbsp;0142</code>) so digits never split across lines.
+                    <strong>Responsive nav &amp; capped drawer:</strong> Offcanvas width caps at
+                    <code>min(19rem, 82vw)</code>, phone digits use non-breaking spaces, and <code>992px&ndash;1199px</code>
+                    tuning keeps the desktop navbar on one crisp row.
                   </li>
                   <li>
                     <strong>Equal-width mobile pills &amp; card gutters:</strong> Below <code>576px</code>,
@@ -982,8 +1088,8 @@
                     explicit aspect boxes, while secondary photos set <code>loading="lazy"</code>.
                   </li>
                   <li>
-                    <strong>Static hosting &amp; SRI:</strong> CDN assets enforce <code>integrity="sha384-..."</code>,
-                    referrer policy is pinned site-wide, and forms submit via <code>GET</code> for GitHub Pages.
+                    <strong>Static hosting, semantics &amp; SRI:</strong> CDN assets enforce <code>integrity="sha384-..."</code>,
+                    footer contact details use semantic <code>&lt;address&gt;</code>, and forms submit via <code>GET</code>.
                   </li>
                 </ul>
               </div>

@@ -50,14 +50,13 @@
   --clinic-accent: #8a3c54;
   --clinic-accent-dark: #6e2c40;
   --clinic-text: #14282c;
-  --clinic-muted: #385257;
+  --clinic-muted: #4a666c;
   --clinic-border: #b8ced3;
-  --clinic-border-ui: #668991;
+  --clinic-border-ui: #557880;
   --clinic-border-warm: #ddd5c9;
-  --clinic-border-input: #557880;
   --clinic-surface-border: color-mix(in oklab, var(--clinic-primary) 18%, var(--clinic-border-warm));
-  --clinic-error: #9e243b;
-  --clinic-error-bg: #fdf3f5;
+  --clinic-error: #a62626;
+  --clinic-error-bg: #fdf4f4;
   --clinic-ease: cubic-bezier(0.16, 1, 0.3, 1);
 
   /* 2. Bootstrap 5 global root token overrides (Layer 1) */
@@ -274,6 +273,7 @@ header .nav-link.active {
 }
 
 header .offcanvas-lg {
+  --bs-offcanvas-width: min(19rem, 82vw);
   --bs-offcanvas-bg: var(--clinic-porcelain);
   --bs-offcanvas-color: var(--clinic-text);
   --bs-offcanvas-border-color: var(--clinic-surface-border);
@@ -372,6 +372,23 @@ main .row:target h2 {
 
 header .navbar .btn-accent.active {
   box-shadow: 0 0 0 2px var(--clinic-porcelain), 0 0 0 4px var(--clinic-accent);
+}
+
+/* Keep the desktop navbar on one crisp row across the 960px lg container (992px–1199px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  header .nav-link {
+    padding-inline: 0.55rem;
+  }
+
+  header .nav-link::after {
+    left: 0.55rem;
+    right: 0.55rem;
+  }
+
+  header .navbar .btn-accent {
+    padding-inline: 0.9rem;
+    white-space: nowrap;
+  }
 }
 
 .clinic-eyebrow {
@@ -577,7 +594,7 @@ main form .form-label {
 main form .form-control {
   font-size: max(1rem, 1em);
   min-height: 44px;
-  border-color: var(--clinic-border-input);
+  border-color: var(--clinic-border-ui);
   background-color: var(--bs-white);
   color: var(--clinic-text);
 }
@@ -588,7 +605,7 @@ main form .form-control:focus {
 }
 
 main form .form-check-input {
-  border-color: var(--clinic-border-input);
+  border-color: var(--clinic-border-ui);
   accent-color: var(--clinic-primary);
 }
 
