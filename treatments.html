@@ -104,7 +104,7 @@
           </div>
           <div class="col-lg-7">
             <div class="table-responsive rounded-4 border bg-white shadow-sm">
-              <table class="table table-hover align-middle mb-0 small">
+              <table class="table align-middle mb-0 small">
                 <caption class="visually-hidden">
                   Comparison of Initial Consultation and Follow-Up Session appointments
                 </caption>
@@ -117,17 +117,14 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <th scope="row" class="py-2 px-3">Time set aside</th>
-                    <td class="py-2 px-3">
-                      <span
-                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle">90
-                        mins</span>
-                    </td>
-                    <td class="py-2 px-3">
-                      <span
-                        class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle">45
-                        mins</span>
-                    </td>
+                    <th scope="row" class="py-2 px-3">Best for</th>
+                    <td class="py-2 px-3">New patients &amp; first visits</td>
+                    <td class="py-2 px-3">Returning patients &amp; ongoing care</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-2 px-3">Duration</th>
+                    <td class="py-2 px-3 fw-semibold">90 mins</td>
+                    <td class="py-2 px-3 fw-semibold">45 mins</td>
                   </tr>
                   <tr>
                     <th scope="row" class="py-2 px-3">Fee</th>
@@ -135,23 +132,16 @@
                     <td class="py-2 px-3 fw-semibold">£100</td>
                   </tr>
                   <tr>
-                    <th scope="row" class="py-2 px-3">Main focus</th>
-                    <td class="py-2 px-3">Story, gentle checks &amp; first treatment</td>
-                    <td class="py-2 px-3">Progress check &amp; ongoing care</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="py-2 px-3">What to wear</th>
-                    <td class="py-2 px-3">Loose, comfortable clothing</td>
-                    <td class="py-2 px-3">Loose, comfortable clothing</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="py-2 px-3 border-bottom-0">GP referral</th>
-                    <td class="py-2 px-3 border-bottom-0 text-body-secondary fw-semibold">Not required</td>
-                    <td class="py-2 px-3 border-bottom-0 text-body-secondary fw-semibold">Not required</td>
+                    <th scope="row" class="py-2 px-3 border-bottom-0">Includes</th>
+                    <td class="py-2 px-3 border-bottom-0">Full history, gentle movement check &amp; first treatment</td>
+                    <td class="py-2 px-3 border-bottom-0">Progress review, hands-on care &amp; aftercare updates</td>
                   </tr>
                 </tbody>
               </table>
             </div>
+            <p class="small text-body-secondary mt-2 mb-0">
+              No GP referral required &middot; Wear loose, comfortable clothing for every visit.
+            </p>
           </div>
         </div>
       </div>
@@ -160,7 +150,8 @@
     <!-- 2. Interactive .nav-pills Appointment Switcher -->
     <section class="py-4 py-lg-5 border-top">
       <div class="container">
-        <ul class="nav nav-pills d-inline-flex flex-wrap gap-1 mb-4" id="appointmentTabs" role="tablist">
+        <ul class="nav nav-pills d-inline-flex flex-wrap gap-1 mb-4" id="appointmentTabs" role="tablist"
+          aria-label="Appointment types">
           <li class="nav-item" role="none">
             <button class="nav-link active" id="initial-tab" data-bs-toggle="pill" data-bs-target="#initial-pane"
               type="button" role="tab" aria-controls="initial-pane" aria-selected="true">
@@ -200,16 +191,16 @@
                 </p>
                 <ul class="list-group list-group-flush mb-4">
                   <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">Your story first</div>
+                    <div class="fw-semibold text-primary-emphasis">First 25 mins &middot; Listening &amp; background</div>
                     <div class="text-body-secondary">We talk through what brought you in, your daily routine, and what you would like to feel easier doing.</div>
                   </li>
                   <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">Gentle movement check</div>
+                    <div class="fw-semibold text-primary-emphasis">Next 15 mins &middot; Gentle movement check</div>
                     <div class="text-body-secondary">Simple, everyday movements in loose clothing help spot where things feel guarded or stiff.</div>
                   </li>
                   <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">Tailored treatment &amp; plan</div>
-                    <div class="text-body-secondary">Supportive hands-on care is explained as we go, followed by practical ideas for between visits.</div>
+                    <div class="fw-semibold text-primary-emphasis">Final 50 mins &middot; Hands-on care &amp; plan</div>
+                    <div class="text-body-secondary">Supportive treatment is explained as we go, followed by practical ideas for between visits.</div>
                   </li>
                 </ul>
                 <div class="d-grid gap-2 d-sm-flex">
@@ -243,15 +234,15 @@
                 </p>
                 <ul class="list-group list-group-flush mb-4">
                   <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">How things have settled</div>
+                    <div class="fw-semibold text-primary-emphasis">First 10 mins &middot; How things have settled</div>
                     <div class="text-body-secondary">We review what has eased, note anything still tender, and see how your week has been.</div>
                   </li>
                   <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">Focused hands-on care</div>
+                    <div class="fw-semibold text-primary-emphasis">Middle 25 mins &middot; Focused hands-on care</div>
                     <div class="text-body-secondary">Attentive manual treatment is adjusted to how your body feels on the day.</div>
                   </li>
                   <li class="list-group-item px-0 py-2">
-                    <div class="fw-semibold text-primary-emphasis">Everyday support</div>
+                    <div class="fw-semibold text-primary-emphasis">Final 10 mins &middot; Everyday adjustments</div>
                     <div class="text-body-secondary">You leave with realistic posture, breathing, or gentle mobility habits for work and home.</div>
                   </li>
                 </ul>
@@ -345,51 +336,57 @@
       </div>
     </section>
 
-    <!-- 4. What Happens in a Session — Three-Step Roadmap -->
+    <!-- 4. Gentle Hands-On Methods (distinct from appointment timing above) -->
     <section class="py-4 py-lg-5 border-top">
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-lg-8 text-center mb-4">
-            <span class="small text-uppercase fw-semibold clinic-eyebrow mb-2">Step by step</span>
-            <h2 class="h2 mb-2">What happens <em>in a session</em></h2>
+            <span class="small text-uppercase fw-semibold clinic-eyebrow mb-2">Gentle methods</span>
+            <h2 class="h2 mb-2">How hands-on care feels</h2>
             <p class="text-body-secondary mb-0">
-              Every appointment follows the same clear rhythm, so you always know what comes next.
+              Every technique is described beforehand and adjusted to your comfort — never rushed or forceful.
             </p>
           </div>
         </div>
         <div class="row row-cols-1 row-cols-md-3 g-3 g-lg-4">
           <div class="col">
             <div class="card shadow-sm h-100">
-              <div class="card-header bg-primary-subtle small fw-semibold text-primary-emphasis">01 · Conversation</div>
               <div class="card-body">
-                <h3 class="h5 fw-semibold mb-2">An unhurried conversation</h3>
+                <span
+                  class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-2">01
+                  &middot; Soft tissue</span>
+                <h3 class="h5 fw-semibold mb-2">Calm muscular release</h3>
                 <p class="card-text mb-0">
-                  We start sitting down and listening — your routine, what feels tight or sore, and what you would like
-                  to get back to doing comfortably.
+                  Slow, steady hands-on work eases guarded muscles around tight shoulders, necks, and lower backs
+                  without sharp or sudden pressure.
                 </p>
               </div>
             </div>
           </div>
           <div class="col">
             <div class="card shadow-sm h-100">
-              <div class="card-header bg-primary-subtle small fw-semibold text-primary-emphasis">02 · Treatment</div>
               <div class="card-body">
-                <h3 class="h5 fw-semibold mb-2">Gentle, explained treatment</h3>
+                <span
+                  class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-2">02
+                  &middot; Mobilisation</span>
+                <h3 class="h5 fw-semibold mb-2">Gentle joint movement</h3>
                 <p class="card-text mb-0">
-                  Soft tissue release, joint mobilisation, and gentle stretching — always described beforehand and
-                  adjusted to your comfort.
+                  Guided articulation and light stretching encourage stiff joints to move more comfortably at a pace
+                  you stay in control of.
                 </p>
               </div>
             </div>
           </div>
           <div class="col">
             <div class="card shadow-sm h-100">
-              <div class="card-header bg-primary-subtle small fw-semibold text-primary-emphasis">03 · Aftercare</div>
               <div class="card-body">
-                <h3 class="h5 fw-semibold mb-2">Clear aftercare &amp; next steps</h3>
+                <span
+                  class="badge rounded-pill bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-2">03
+                  &middot; Everyday support</span>
+                <h3 class="h5 fw-semibold mb-2">Simple habits for home</h3>
                 <p class="card-text mb-0">
-                  You leave with straightforward self-care ideas, a realistic movement tip if helpful, and honest
-                  guidance on whether you need a follow-up.
+                  One or two realistic posture, breathing, or gentle mobility ideas that fit an ordinary week, plus
+                  honest guidance on follow-up spacing.
                 </p>
               </div>
             </div>

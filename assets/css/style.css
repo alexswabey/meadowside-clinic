@@ -645,6 +645,10 @@ main form .form-control:user-valid {
     border-left-color: CanvasText;
   }
 
+  main .nav-pills .nav-link.active {
+    border: 2px solid Highlight;
+  }
+
   .clinic-eyebrow::before {
     display: none;
   }
