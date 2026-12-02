@@ -3,11 +3,8 @@
   <desc id="mapDesc">Editorial street map of Twickenham Green showing Meadowside Clinic at 14 The Green on the north side of the triangular green and cricket pitch, framed by Staines Road (A305), Hampton Road (A311), First Cross Road, Second Cross Road, and Heath Road, with nearby bus stop (routes 110, 290 and 490) and walking cues to Strawberry Hill Station (8 minutes) and Twickenham Station (12 minutes).</desc>
 
   <defs>
-    <filter id="cardShadow" x="-10%" y="-15%" width="120%" height="140%">
-      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#14282C" flood-opacity="0.10" />
-    </filter>
     <clipPath id="mapFrame">
-      <rect width="800" height="500" rx="0" />
+      <rect width="800" height="500" />
     </clipPath>
   </defs>
 
@@ -18,76 +15,75 @@
     <!-- Subtle residential building footprints (Warm Linen neighbourhood texture) -->
     <g fill="#ECE8E0" stroke="#DFD9CE" stroke-width="1">
       <!-- North of Staines Road / The Green (Victorian terraces & clinic parade) -->
-      <rect x="44" y="198" width="46" height="24" rx="3" transform="rotate(-9 44 198)" />
-      <rect x="104" y="188" width="52" height="24" rx="3" transform="rotate(-9 104 188)" />
-      <rect x="198" y="172" width="58" height="24" rx="3" transform="rotate(-9 198 172)" />
-      <rect x="268" y="161" width="56" height="24" rx="3" transform="rotate(-9 268 161)" />
-      <rect x="336" y="150" width="60" height="24" rx="3" transform="rotate(-9 336 150)" />
-      <rect x="408" y="139" width="52" height="24" rx="3" transform="rotate(-9 408 139)" />
-      <rect x="524" y="122" width="58" height="24" rx="3" transform="rotate(-9 524 122)" />
-      <rect x="596" y="111" width="54" height="24" rx="3" transform="rotate(-9 596 111)" />
-      <rect x="692" y="96" width="62" height="24" rx="3" transform="rotate(-9 692 96)" />
+      <rect x="34" y="182" width="46" height="22" rx="3" transform="rotate(-9.2 34 182)" />
+      <rect x="94" y="172" width="50" height="22" rx="3" transform="rotate(-9.2 94 172)" />
+      <rect x="196" y="156" width="54" height="22" rx="3" transform="rotate(-9.2 196 156)" />
+      <rect x="266" y="145" width="54" height="22" rx="3" transform="rotate(-9.2 266 145)" />
+      <rect x="336" y="134" width="56" height="22" rx="3" transform="rotate(-9.2 336 134)" />
+      <rect x="406" y="123" width="50" height="22" rx="3" transform="rotate(-9.2 406 123)" />
+      <rect x="524" y="114" width="56" height="22" rx="3" transform="rotate(-9.2 524 114)" />
+      <rect x="596" y="103" width="54" height="22" rx="3" transform="rotate(-9.2 596 103)" />
+      <rect x="716" y="92" width="58" height="22" rx="3" transform="rotate(-9.2 716 92)" />
 
-      <!-- Secondary north blocks (Albion Rd / Colne Rd) -->
-      <rect x="218" y="110" width="48" height="22" rx="3" transform="rotate(-9 218 110)" />
-      <rect x="510" y="56" width="54" height="22" rx="3" transform="rotate(-9 510 56)" />
-      <rect x="582" y="45" width="54" height="22" rx="3" transform="rotate(-9 582 45)" />
-      <rect x="688" y="34" width="64" height="22" rx="3" transform="rotate(-9 688 34)" />
+      <!-- Secondary north blocks -->
+      <rect x="218" y="96" width="48" height="20" rx="3" transform="rotate(-9.2 218 96)" />
+      <rect x="516" y="42" width="54" height="20" rx="3" transform="rotate(-9.2 516 42)" />
+      <rect x="588" y="31" width="54" height="20" rx="3" transform="rotate(-9.2 588 31)" />
+      <rect x="714" y="28" width="60" height="20" rx="3" transform="rotate(-9.2 714 28)" />
 
       <!-- West of First Cross Road -->
-      <rect x="36" y="274" width="42" height="32" rx="3" transform="rotate(-8 36 274)" />
-      <rect x="98" y="266" width="44" height="34" rx="3" transform="rotate(-8 98 266)" />
-      <rect x="52" y="344" width="44" height="34" rx="3" transform="rotate(-8 52 344)" />
-      <rect x="114" y="336" width="46" height="34" rx="3" transform="rotate(-8 114 336)" />
-      <rect x="68" y="418" width="50" height="30" rx="3" transform="rotate(-14 68 418)" />
+      <rect x="24" y="276" width="42" height="30" rx="3" transform="rotate(-8 24 276)" />
+      <rect x="112" y="264" width="38" height="30" rx="3" transform="rotate(-8 112 264)" />
+      <rect x="34" y="348" width="42" height="30" rx="3" transform="rotate(-8 34 348)" />
+      <rect x="122" y="336" width="38" height="30" rx="3" transform="rotate(-8 122 336)" />
 
       <!-- South of Hampton Road / Heath Road -->
-      <rect x="260" y="428" width="56" height="24" rx="3" transform="rotate(-21 260 428)" />
-      <rect x="330" y="402" width="58" height="24" rx="3" transform="rotate(-21 330 402)" />
-      <rect x="444" y="356" width="54" height="24" rx="3" transform="rotate(-21 444 356)" />
-      <rect x="514" y="328" width="56" height="24" rx="3" transform="rotate(-21 514 328)" />
-      <rect x="606" y="250" width="58" height="24" rx="3" transform="rotate(6 606 250)" />
-      <rect x="684" y="258" width="64" height="24" rx="3" transform="rotate(6 684 258)" />
-      <rect x="614" y="318" width="56" height="26" rx="3" transform="rotate(6 614 318)" />
-      <rect x="692" y="328" width="60" height="26" rx="3" transform="rotate(6 692 328)" />
+      <rect x="268" y="438" width="54" height="22" rx="3" transform="rotate(-26 268 438)" />
+      <rect x="444" y="362" width="52" height="22" rx="3" transform="rotate(-24 444 362)" />
+      <rect x="562" y="254" width="56" height="22" rx="3" transform="rotate(7 562 254)" />
+      <rect x="640" y="262" width="58" height="22" rx="3" transform="rotate(7 640 262)" />
+      <rect x="716" y="271" width="58" height="22" rx="3" transform="rotate(7 716 271)" />
+      <rect x="616" y="324" width="56" height="24" rx="3" transform="rotate(7 616 324)" />
+      <rect x="694" y="334" width="60" height="24" rx="3" transform="rotate(7 694 334)" />
     </g>
 
     <!-- ================================================================
-         ROAD NETWORK — Cased Cartographic Streets (casing then white fill)
+         ROAD NETWORK — Cased Cartographic Streets (clean connected junctions)
          ================================================================ -->
     <!-- 1. Secondary residential streets (casing) -->
     <g fill="none" stroke="#C5D5D9" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
-      <!-- Second Cross Road (west) -->
-      <path d="M 86 244 L 118 446" />
-      <!-- First Cross Road (forms west edge of Twickenham Green) -->
-      <path d="M 164 231 L 194 416 L 204 490" />
+      <!-- Second Cross Road (joins Hampton Rd cleanly) -->
+      <path d="M 86 244 L 124 486" />
+      <!-- First Cross Road (west edge of Twickenham Green) -->
+      <path d="M 164 231 L 194 416 L 208 510" />
       <!-- Colne Road (north off Staines Rd) -->
-      <path d="M 488 178 L 468 20" />
+      <path d="M 488 179 L 464 -10" />
       <!-- Albion Road (north-east off Heath Rd) -->
-      <path d="M 672 150 L 656 20" />
-      <!-- Gould Road / Popes Grove (south-east toward Strawberry Hill) -->
-      <path d="M 412 332 L 474 496" />
-      <path d="M 558 268 L 654 496" />
+      <path d="M 692 147 L 672 -10" />
+      <!-- Gould Road (joins Hampton Rd cleanly at 376,347) -->
+      <path d="M 376 347 L 438 510" />
+      <!-- Popes Grove (joins Hampton Rd cleanly at 486,276) -->
+      <path d="M 486 276 L 604 510" />
     </g>
 
     <!-- 2. Primary arterial roads (casing) -->
     <g fill="none" stroke="#AEC4CA" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
-      <!-- Staines Road (A305) / The Green along north edge -->
+      <!-- Staines Road (A305) / The Green -->
       <path d="M -10 260 Q 170 230 350 201 T 565 167 L 810 128" />
-      <!-- Hampton Road (A311) along south-east edge meeting apex -->
+      <!-- Hampton Road (A311) -->
       <path d="M 88 508 Q 245 412 390 340 Q 495 298 565 167" />
-      <!-- Heath Road (A305) continuing east from the apex -->
+      <!-- Heath Road (A305) -->
       <path d="M 565 167 Q 655 186 810 206" />
     </g>
 
     <!-- 3. Secondary residential streets (crisp white fill) -->
     <g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M 86 244 L 118 446" />
-      <path d="M 164 231 L 194 416 L 204 490" />
-      <path d="M 488 178 L 468 20" />
-      <path d="M 672 150 L 656 20" />
-      <path d="M 412 332 L 474 496" />
-      <path d="M 558 268 L 654 496" />
+      <path d="M 86 244 L 124 486" />
+      <path d="M 164 231 L 194 416 L 208 510" />
+      <path d="M 488 179 L 464 -10" />
+      <path d="M 692 147 L 672 -10" />
+      <path d="M 376 347 L 438 510" />
+      <path d="M 486 276 L 604 510" />
     </g>
 
     <!-- 4. Primary arterial roads (crisp white fill) -->
@@ -107,95 +103,95 @@
     <!-- ================================================================
          TWICKENHAM GREEN — Park Lawn, Cricket Oval, Footpaths & Trees
          ================================================================ -->
-    <!-- Soft botanical lawn polygon with gentle rounded corners -->
     <path d="M 184 247 Q 182 238 192 236 L 520 185 Q 536 183 528 197 L 458 286 Q 446 301 428 308 L 214 391 Q 204 395 202 384 Z"
       fill="#DCECE6" stroke="#8FB8AC" stroke-width="1.8" stroke-linejoin="round" />
 
     <!-- Iconic Twickenham Green Cricket Outfield & Pitch -->
-    <ellipse cx="332" cy="285" rx="74" ry="44" transform="rotate(-13 332 285)"
+    <ellipse cx="332" cy="292" rx="74" ry="42" transform="rotate(-13 332 292)"
       fill="#E6F2EE" stroke="#B6D3C9" stroke-width="1.2" stroke-dasharray="4,4" />
-    <rect x="318" y="281" width="28" height="8" rx="2" transform="rotate(-13 332 285)"
+    <rect x="318" y="288" width="28" height="8" rx="2" transform="rotate(-13 332 292)"
       fill="#EFECE2" stroke="#C8C2B2" stroke-width="0.9" />
 
-    <!-- Gentle gravel footpaths across the Green -->
-    <g fill="none" stroke="#CFC9BA" stroke-width="1.6" stroke-dasharray="4,4" stroke-linecap="round">
-      <path d="M 188 290 Q 270 278 395 264 L 478 248" />
-      <path d="M 278 224 Q 305 288 338 342" />
+    <!-- Gentle gravel footpaths curving clear of park title -->
+    <g fill="none" stroke="#CFC9BA" stroke-width="1.5" stroke-dasharray="4,4" stroke-linecap="round">
+      <path d="M 188 296 Q 230 290 258 288" />
+      <path d="M 406 266 Q 444 258 480 246" />
+      <path d="M 278 224 Q 290 242 296 254" />
+      <path d="M 326 328 Q 332 338 338 344" />
     </g>
 
-    <!-- Mature perimeter tree canopy clusters (botanical sage-eucalyptus circles) -->
+    <!-- Mature perimeter tree canopy clusters -->
     <g aria-hidden="true">
-      <!-- West edge along First Cross Rd -->
       <circle cx="196" cy="252" r="11" fill="#B7D7CC" />
       <circle cx="205" cy="246" r="8" fill="#A2C9BC" />
       <circle cx="206" cy="348" r="12" fill="#B7D7CC" />
       <circle cx="216" cy="358" r="9" fill="#A2C9BC" />
       <circle cx="228" cy="368" r="11" fill="#C4E0D6" />
-      <!-- North edge facing The Green -->
       <circle cx="272" cy="233" r="9" fill="#B7D7CC" />
       <circle cx="394" cy="215" r="10" fill="#A9CEC2" />
       <circle cx="406" cy="212" r="7" fill="#C4E0D6" />
       <circle cx="486" cy="202" r="11" fill="#B7D7CC" />
       <circle cx="498" cy="207" r="8" fill="#A2C9BC" />
-      <!-- South-east edge along Hampton Rd -->
       <circle cx="448" cy="276" r="10" fill="#B7D7CC" />
       <circle cx="436" cy="288" r="9" fill="#A2C9BC" />
-      <circle cx="386" cy="312" r="8" fill="#C4E0D6" />
+      <circle cx="386" cy="316" r="8" fill="#C4E0D6" />
     </g>
 
-    <!-- Park Title (classic italic serif cartography) -->
+    <!-- Park Title (crisp vector italic serif, clear of paths & pitch) -->
     <text x="332" y="274" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18"
       font-weight="600" fill="#0C3C45" text-anchor="middle">Twickenham Green</text>
-    <text x="332" y="308" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500"
+    <text x="332" y="314" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600"
       letter-spacing="0.06em" fill="#3B615A" text-anchor="middle">CRICKET PITCH</text>
 
     <!-- ================================================================
-         STREET & NEIGHBOURHOOD LABELS (placed cleanly clear of markers)
+         STREET & NEIGHBOURHOOD LABELS (aligned cleanly off road casings)
          ================================================================ -->
-    <g font-family="system-ui, -apple-system, sans-serif" fill="#4A666C" font-weight="600" font-size="12.5">
-      <text x="74" y="236" transform="rotate(-9 74 236)" text-anchor="middle">Staines Rd (A305)</text>
-      <text x="262" y="206" transform="rotate(-9 262 206)" text-anchor="middle">The Green</text>
-      <text x="314" y="384" transform="rotate(-21 314 384)" text-anchor="middle">Hampton Rd (A311)</text>
-      <text x="720" y="185" transform="rotate(7 720 185)" text-anchor="middle">Heath Rd (A305)</text>
+    <g font-family="system-ui, -apple-system, sans-serif" fill="#4A666C" font-weight="600" font-size="12">
+      <text x="80" y="227" transform="rotate(-9.2 80 227)" text-anchor="middle">Staines Rd (A305)</text>
+      <text x="248" y="199" transform="rotate(-9.2 248 199)" text-anchor="middle">The Green</text>
+      <text x="303" y="411" transform="rotate(-27 303 411)" text-anchor="middle">Hampton Rd (A311)</text>
+      <text x="716" y="176" transform="rotate(7.4 716 176)" text-anchor="middle">Heath Rd (A305)</text>
     </g>
 
-    <g font-family="system-ui, -apple-system, sans-serif" fill="#547076" font-weight="500" font-size="11.5">
-      <text x="166" y="330" transform="rotate(81 166 330)" text-anchor="middle">First Cross Rd</text>
-      <text x="90" y="346" transform="rotate(81 90 346)" text-anchor="middle">Second Cross Rd</text>
-      <text x="656" y="56" transform="rotate(83 656 56)" text-anchor="middle">Albion Rd</text>
-      <text x="434" y="420" transform="rotate(68 434 420)" text-anchor="middle">Gould Rd</text>
+    <g font-family="system-ui, -apple-system, sans-serif" fill="#547076" font-weight="500" font-size="11">
+      <text x="163" y="330" transform="rotate(80.8 163 330)" text-anchor="middle">First Cross Rd</text>
+      <text x="85" y="346" transform="rotate(81 85 346)" text-anchor="middle">Second Cross Rd</text>
+      <text x="698" y="56" transform="rotate(83 698 56)" text-anchor="middle">Albion Rd</text>
+      <text x="387" y="418" transform="rotate(69 387 418)" text-anchor="middle">Gould Rd</text>
     </g>
 
     <!-- ================================================================
-         TRANSPORT & WAYFINDING MARKERS
+         TRANSPORT & WAYFINDING MARKERS (pure crisp vector — no blur filters)
          ================================================================ -->
     <!-- Nearby Bus Stop marker & pill -->
     <line x1="498" y1="174" x2="546" y2="108" stroke="#12525E" stroke-width="1.5" stroke-dasharray="3,3" />
     <circle cx="498" cy="175" r="6" fill="#12525E" stroke="#FAFCFD" stroke-width="2" />
-    <g filter="url(#cardShadow)">
-      <rect x="496" y="78" width="172" height="30" rx="15" fill="#EAF3F5" stroke="#12525E" stroke-width="1.4" />
-      <text x="582" y="98" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600"
-        fill="#0C3C45" text-anchor="middle">Buses 110 &#183; 290 &#183; 490</text>
+    <g>
+      <rect x="498" y="81" width="164" height="30" rx="15" fill="#14282C" fill-opacity="0.08" />
+      <rect x="498" y="78" width="164" height="30" rx="15" fill="#EAF3F5" stroke="#12525E" stroke-width="1.4" />
+      <text x="580" y="93" dominant-baseline="central" font-family="system-ui, -apple-system, sans-serif"
+        font-size="12" font-weight="600" fill="#0C3C45" text-anchor="middle">Buses 110 &#183; 290 &#183; 490</text>
     </g>
 
-    <!-- Twickenham Station cue (east-northeast along Heath Rd) -->
-    <g filter="url(#cardShadow)">
-      <rect x="572" y="216" width="194" height="28" rx="14" fill="#FAFCFD" stroke="#B8CED3" stroke-width="1.3" />
-      <text x="669" y="234" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600"
-        fill="#0C3C45" text-anchor="middle">Twickenham Stn &#183; 12 min &#8594;</text>
+    <!-- Twickenham Station cue (east along Heath Rd) -->
+    <g>
+      <rect x="572" y="219" width="192" height="28" rx="14" fill="#14282C" fill-opacity="0.08" />
+      <rect x="572" y="216" width="192" height="28" rx="14" fill="#FAFCFD" stroke="#B8CED3" stroke-width="1.3" />
+      <text x="668" y="230" dominant-baseline="central" font-family="system-ui, -apple-system, sans-serif"
+        font-size="12" font-weight="600" fill="#0C3C45" text-anchor="middle">Twickenham Stn &#183; 12 min &#8594;</text>
     </g>
 
     <!-- Strawberry Hill Station cue (south-east along Gould Rd / Popes Grove) -->
-    <g filter="url(#cardShadow)">
-      <rect x="424" y="446" width="212" height="28" rx="14" fill="#FAFCFD" stroke="#B8CED3" stroke-width="1.3" />
-      <text x="530" y="464" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600"
-        fill="#0C3C45" text-anchor="middle">Strawberry Hill Stn &#183; 8 min &#8600;</text>
+    <g>
+      <rect x="424" y="451" width="212" height="28" rx="14" fill="#14282C" fill-opacity="0.08" />
+      <rect x="424" y="448" width="212" height="28" rx="14" fill="#FAFCFD" stroke="#B8CED3" stroke-width="1.3" />
+      <text x="530" y="462" dominant-baseline="central" font-family="system-ui, -apple-system, sans-serif"
+        font-size="12" font-weight="600" fill="#0C3C45" text-anchor="middle">Strawberry Hill Stn &#183; 8 min &#8600;</text>
     </g>
 
     <!-- ================================================================
          MEADOWSIDE CLINIC PIN & FLOATING LABEL CARD (14 The Green)
          ================================================================ -->
-    <!-- Soft Dusty Rose location halo -->
     <circle cx="348" cy="194" r="22" fill="#814B62" fill-opacity="0.14" />
     <circle cx="348" cy="194" r="12" fill="#814B62" fill-opacity="0.18" />
 
@@ -204,24 +200,25 @@
       fill="#814B62" stroke="#FAFCFD" stroke-width="2" />
     <circle cx="348" cy="171" r="4.5" fill="#FAFCFD" />
 
-    <!-- Stem & Floating Warm Linen Clinic Card -->
+    <!-- Stem & Floating Warm Linen Clinic Card (pure vector shadow for razor-sharp text) -->
     <line x1="348" y1="126" x2="348" y2="155" stroke="#12525E" stroke-width="1.6" />
-    <g filter="url(#cardShadow)">
+    <g>
+      <rect x="218" y="63" width="260" height="66" rx="11" fill="#14282C" fill-opacity="0.09" />
       <rect x="218" y="60" width="260" height="66" rx="11" fill="#F5F2ED" stroke="#12525E" stroke-width="1.8" />
-      <text x="348" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700"
-        fill="#0C3C45" text-anchor="middle">Meadowside Clinic</text>
-      <text x="348" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600"
-        fill="#65374B" text-anchor="middle">14 The Green, TW2 5QA</text>
+      <text x="348" y="83" dominant-baseline="central" font-family="Georgia, 'Times New Roman', serif" font-size="17"
+        font-weight="700" fill="#0C3C45" text-anchor="middle">Meadowside Clinic</text>
+      <text x="348" y="106" dominant-baseline="central" font-family="system-ui, -apple-system, sans-serif"
+        font-size="13.5" font-weight="600" fill="#65374B" text-anchor="middle">14 The Green, TW2 5QA</text>
     </g>
 
     <!-- ================================================================
-         COMPASS & SCALE BAR (top-left architectural finish)
+         COMPASS & SCALE BAR
          ================================================================ -->
     <g transform="translate(52, 54)">
       <circle cx="0" cy="0" r="21" fill="#FAFCFD" stroke="#B8CED3" stroke-width="1.5" />
       <polygon points="0,-12 4.5,2 0,-1 -4.5,2" fill="#12525E" />
-      <text x="0" y="14" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700"
-        fill="#4A666C" text-anchor="middle">N</text>
+      <text x="0" y="11" dominant-baseline="central" font-family="system-ui, -apple-system, sans-serif" font-size="11"
+        font-weight="700" fill="#4A666C" text-anchor="middle">N</text>
     </g>
 
     <g transform="translate(22, 474)">
