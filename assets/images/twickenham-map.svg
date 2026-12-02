@@ -28,9 +28,9 @@
   </g>
 
   <!-- Road labels placed clear of strokes -->
-  <text x="122" y="286" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#385257" text-anchor="middle">Staines Rd (A311)</text>
-  <text x="412" y="438" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#385257" text-anchor="middle">Hampton Rd</text>
-  <text x="682" y="244" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#385257" text-anchor="middle">Heath Rd</text>
+  <text x="122" y="286" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#4A666C" text-anchor="middle">Staines Rd (A311)</text>
+  <text x="412" y="438" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#4A666C" text-anchor="middle">Hampton Rd</text>
+  <text x="682" y="244" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#4A666C" text-anchor="middle">Heath Rd</text>
 
   <!-- Station walking cues -->
   <text x="166" y="406" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#0C3C45" text-anchor="middle">&#8601; Strawberry Hill Stn &#183; 8 min</text>
@@ -46,19 +46,19 @@
   <line x1="345" y1="274" x2="345" y2="226" stroke="#12525E" stroke-width="3" stroke-linecap="round" stroke-dasharray="5,5" />
 
   <!-- Clinic Pin -->
-  <circle cx="345" cy="212" r="20" fill="#8A3C54" fill-opacity="0.14" />
-  <circle cx="345" cy="212" r="9" fill="#8A3C54" stroke="#FAFCFD" stroke-width="2.5" />
+  <circle cx="345" cy="212" r="20" fill="#765770" fill-opacity="0.14" />
+  <circle cx="345" cy="212" r="9" fill="#765770" stroke="#FAFCFD" stroke-width="2.5" />
 
   <!-- Clinic Label Card -->
   <line x1="345" y1="152" x2="345" y2="192" stroke="#12525E" stroke-width="1.6" />
   <rect x="215" y="86" width="260" height="66" rx="10" fill="#F5F2ED" stroke="#12525E" stroke-width="1.8" />
   <text x="345" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0C3C45" text-anchor="middle">Meadowside Clinic</text>
-  <text x="345" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#6E2C40" text-anchor="middle">14 The Green, TW2 5QA</text>
+  <text x="345" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#5B4056" text-anchor="middle">14 The Green, TW2 5QA</text>
 
   <!-- Minimal Compass -->
   <g transform="translate(72, 74)">
     <circle cx="0" cy="0" r="20" fill="#FAFCFD" stroke="#B8CED3" stroke-width="1.5" />
     <polygon points="0,-11 4.5,3 0,0 -4.5,3" fill="#12525E" />
-    <text x="0" y="14" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#385257" text-anchor="middle">N</text>
+    <text x="0" y="14" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#4A666C" text-anchor="middle">N</text>
   </g>
 </svg>

@@ -82,7 +82,7 @@ Desktop = `1440x900`, Mobile = `390x844` (tablet `768x1024` and minimum-width `3
 | 9 | Enquiry flow (Contact → Thank You) | Submit valid form | ✅ | ✅ | `thank-you.html` shown with next steps + disclosure | PASS (GET action; live-site check) |
 | 10 | Tap-to-call | Click/tap header + body `tel:` links | ✅ | ✅ | Dialer invoked on mobile; number never wraps mid-digit (`&nbsp;` joins) | PASS (link check + html-validate `tel-non-breaking`) |
 | 11 | Branded 404 | Visit unknown URL on the live site | ✅ | ✅ | GitHub Pages serves `404.html` (home / book / contact CTAs + phone) | PASS (live-site check) |
-| 12 | Focus rings | `Tab` through nav, buttons, form fields | ✅ | ✅ | 3px Rosewood outline, `≥ 3:1` against Porcelain/Mist/white | PASS (focus-visible check) |
+| 12 | Focus rings | `Tab` through nav, buttons, form fields | ✅ | ✅ | 3px Dusty Heather outline, `≥ 3:1` against Porcelain/Mist/white | PASS (focus-visible check) |
 | 13 | Windows High Contrast | Emulate `forced-colors: active` | ✅ | ✅ | Card/button/nav borders and focus outlines render in system colours | PASS (emulated media check) |
 | 14 | Reduced motion | Emulate `prefers-reduced-motion: reduce` | ✅ | ✅ | No transforms/transitions; smooth scroll becomes `auto` | PASS (emulated media check) |
 | 15 | Horizontal overflow | Measure at all 4 breakpoints (`1440`, `768`, `390`, `320`) | ✅ | ✅ | `scrollWidth == clientWidth` on every page | PASS (overflow check, both engines) |
