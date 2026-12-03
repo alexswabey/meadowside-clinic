@@ -1,6 +1,6 @@
 # Testing — Meadowside Clinic
 
-How the site was verified before submission. This document covers **how** we tested: environments, user-story walkthroughs, and the test matrix. What the site does and the headline validation summary live in [`README.md`](README.md); the automated scripts live in the sibling project-state repository (`twickenham-osteopath-project-state`) and run via `npm run qa:fast | qa:full | qa:links | qa:lighthouse | qa:w3c`.
+How the site is verified. This document covers **how** we tested: environments, user-story walkthroughs, and the test matrix. What the site does and the headline validation summary live in [`README.md`](README.md); the automated scripts live in the sibling project-state repository (`twickenham-osteopath-project-state`) and run via `npm run qa:fast | qa:full | qa:links | qa:lighthouse | qa:w3c`.
 
 ---
 
@@ -41,13 +41,13 @@ Each story was walked end-to-end in WebKit and Chromium at `1440x900` and `390x8
 
 **Scenario:** A St Margarets resident is driving a relative in. They need parking info and want to call ahead—without hunting through the site.
 
-1. Open **Visiting** — read the address, open the Google Maps link, and check the Twickenham Green line-drawing map.
+1. Open **Visiting** — read the address, open the Google Maps link, inspect the illustrated Twickenham Green SVG map, and click **Expand map** to view `#mapModal` (plus its standalone SVG link).
 2. Switch to the *Car & Parking* tab and verify the always-visible *Ground-floor, step-free clinic* callout (`#accessibility`) directly below.
 3. Locate the phone number: inline in the header on desktop, full row inside the drawer on mobile—tap/click to call.
 
 **Acceptance criteria**
 
-- Visiting: both travel tabs (*Rail & Bus* / *Car & Parking*) switch cleanly; `#accessibility` step-free block is visible on initial load; SVG map renders with legible labels; Google Maps link opens in a new context.
+- Visiting: both travel tabs (*Rail & Bus* / *Car & Parking*) switch cleanly; `#accessibility` step-free block is visible on initial load; SVG map renders cleanly and opens/closes in `#mapModal` (`Esc` & backdrop); Google Maps link opens in a new context.
 - Header: number visible without opening the menu at `≥ 992px`; drawer row fits at `320x568` without clipping; `tel:+442085550142` well-formed on all pages.
 
 ### US-3 — A returning patient sends an enquiry and gets a confirmation
@@ -76,7 +76,7 @@ Desktop = `1440x900`, Mobile = `390x844` (tablet `768x1024` and minimum-width `3
 | 3 | Skip link | First `Tab` press | ✅ | ✅ | Link becomes visible at top-left; Enter jumps to `#main-content` | PASS (focus check) |
 | 4 | Direct session anchors (Treatments) | Follow Home *Initial* / *Follow-Up* cards to `#initial-consultation` / `#follow-up-session` | ✅ | ✅ | Both sections visible immediately, clear sticky header, images decode cleanly | PASS (anchor clearance + image check) |
 | 5 | Stay-open FAQ (Treatments) | Open two items simultaneously | ✅ | ✅ | Both stay open (no `data-bs-parent`) | PASS (FAQ check) |
-| 6 | Travel tabs, step-free block & map (Visiting) | Switch *Rail & Bus* / *Car & Parking*; confirm `#accessibility` is visible on load; inspect SVG | ✅ | ✅ | Tabs switch; step-free callout always visible; map renders, labels legible | PASS (pill + visibility + zero-sized-SVG check) |
+| 6 | Travel tabs, step-free block & map (Visiting) | Switch *Rail & Bus* / *Car & Parking*; open/close `#mapModal`; confirm `#accessibility` is visible on load; inspect SVG | ✅ | ✅ | Tabs switch; `#mapModal` opens, passes axe, and closes on `Esc`; `#accessibility` always visible; map labels crisp | PASS (`qa:full`, both engines) |
 | 7 | Visit checklist (Booking) | Toggle *Quick visit checklist* | ✅ | ✅ | `.collapse` expands/closes, `aria-expanded` tracks state | PASS (collapse check) |
 | 8 | Form validation (Contact) | Leave fields empty / type 5 chars in message; blur | ✅ | ✅ | No hints on load; hints appear only via `:user-invalid` after interaction | PASS (`:user-invalid` check, both engines) |
 | 9 | Enquiry flow (Contact → Thank You) | Submit valid form | ✅ | ✅ | `thank-you.html` shown with next steps + disclosure | PASS (GET action; live-site check) |
@@ -92,7 +92,7 @@ Desktop = `1440x900`, Mobile = `390x844` (tablet `768x1024` and minimum-width `3
 
 ---
 
-## 4. Automated Evidence (2026-12-02)
+## 4. Automated Evidence (2026-12-03)
 
 | Command (project-state repo) | Scope | Result |
 | --- | --- | --- |
@@ -100,9 +100,9 @@ Desktop = `1440x900`, Mobile = `390x844` (tablet `768x1024` and minimum-width `3
 | `npm run qa:html` (html-validate) | All 9 HTML files (`8` clinic pages + `showcase.html`), offline | `0` errors |
 | `npm run qa:links` (linkinator) | All 9 pages as crawl starts: same-origin links, `#fragment` targets, CSS `url()`, `redirects: "error"` | `36` OK, `0` broken |
 | `npm run qa:fast` | Stylelint + html-validate + Chromium/`axe-core` quick pass | PASS |
-| `npm run qa:full` | Stylelint + html-validate + `linkinator` + WebKit & Chromium Playwright/`axe-core` (4 breakpoints + interactive states) | PASS, `0` violations |
-| `npm run qa:w3c` | W3C Nu HTML + Jigsaw CSS (live validators) | `0` errors / `0` warnings across all 9 HTML files + CSS |
-| `npm run qa:lighthouse` | Lighthouse `13.6.0`, milestone preset: `index.html` + `booking.html` × mobile + desktop (`v1.0-submitted` baseline) | Mobile `99` / `98` Perf, `100` A11y/BP/SEO · Desktop `100/100/100/100` (see §5) |
+| `npm run qa:full` | Stylelint + html-validate + `linkinator` + WebKit & Chromium Playwright/`axe-core` (4 breakpoints + interactive states incl. `#mapModal`) | PASS, `0` violations |
+| `npm run qa:w3c` | W3C Nu HTML + Jigsaw CSS (live validators) | `0` errors / `0` warnings on Jigsaw CSS (`2026-12-03`) & across all 9 HTML pages on Nu HTML (`vnu 26.11.20` baseline; post-modal HTML re-verified with `html-validate` due to Nu rate-limiting) |
+| `npm run qa:lighthouse` | Lighthouse `13.6.0`, milestone preset: `index.html` + `booking.html` × mobile + desktop (promoted `main`) | Mobile `97` / `99` Perf, `100` A11y/BP/SEO · Desktop `100/100/100/100` (see §5) |
 
 Screenshots of every clinic page (desktop `1440x900`, mobile `390x844`) and the validator/Lighthouse reports are stored in [`docs/screenshots/`](docs/screenshots/).
 
@@ -110,7 +110,7 @@ Screenshots of every clinic page (desktop `1440x900`, mobile `390x844`) and the 
 
 ## 5. Known Limitations & Deliberate Trade-offs
 
-- **Lighthouse runs against a local static-server preview** (no cache headers, single machine) — `lighthouse_qa.mjs` serves the exact site tree and reuses Playwright's Chromium binary. GitHub Pages serves the same assets from a global CDN with long `max-age` values, so production Core Web Vitals should be at least as good. Mobile Performance scores `98–99` due to sub-second LCP/FCP timing variance under Lighthouse's 4× CPU throttling; desktop scores `100`.
+- **Lighthouse runs against a local static-server preview** (no cache headers, single machine) — `lighthouse_qa.mjs` serves the exact site tree and reuses Playwright's Chromium binary. GitHub Pages serves the same assets from a global CDN with long `max-age` values, so production Core Web Vitals should be at least as good. Mobile Performance scores `97–99` due to sub-second LCP/FCP timing variance under Lighthouse's 4× CPU throttling; desktop scores `100`.
 - **`style.css` is intentionally not minified** (Lighthouse's `unminified-css` insight). Readable, commented code is a course requirement; the file is `748` lines / ~19.7 kB.
 - **~90% of CDN Bootstrap CSS is unused** (Lighthouse's `unused-css-rules` insight). Inherent to the locked decision to ship unmodified Bootstrap 5.3.9 via CDN rather than a custom build.
 - **Home session cards stack at `4:3` below `576px` (`col-12 col-sm-4`).** Keeping the photo full-width on narrow phones prevents cropping the consultation scenes into tall narrow strips, then switches to a compact side-by-side horizontal card from `576px` upward.
