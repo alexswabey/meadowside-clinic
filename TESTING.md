@@ -29,13 +29,13 @@ Each story was walked end-to-end in WebKit and Chromium at `1440x900` and `390x8
 1. Land on **Home** — sunlit room photo, short introduction to Lydia, common reasons people visit, and the two appointment pathways side by side with duration **and fee** (`£200` / `£100`) linking directly to `#initial-consultation` and `#follow-up-session`.
 2. Open **Treatments** — compare the sessions in the table (*Best for*, *Duration*, *Fee*, *Includes*, with GP referral, clothing, and card payment noted cleanly underneath), inspect both always-visible paced session breakdowns, and read the 5-item FAQ (including payment & 24-hour rescheduling) with more than one answer open at once.
 3. Read the *How hands-on care feels* gentle methods section (*Soft tissue*, *Mobilisation*, *Everyday support*).
-4. Open **Booking** — choose a slot in the calendar (or open it in a new tab if slow to load), or fall back to *Send Booking Enquiry* / *Call*.
+4. Open **Booking** — switch between *Initial Consultation · 90 mins* and *Follow-Up · 45 mins* using the `.nav-pills` bar to pick a Cal.com slot (or open either session link in a new tab), or fall back to *Send Booking Enquiry* / *Call*.
 
 **Acceptance criteria**
 
 - Home: both fees visible without scrolling to Treatments; both cards keyboard-reachable.
 - Treatments: table row *Fee* reads `£200` / `£100`; FAQ accordion keeps earlier answers open; no content hidden behind a referral requirement.
-- Booking: calendar interactive, or the two fallback actions reachable; phone number tap-to-call.
+- Booking: both `.nav-pills` session tabs switch cleanly and load Cal.com (`90min` / `45min`), fallback new-tab/contact actions are reachable, and phone number is tap-to-call.
 
 ### US-2 — A local resident checks how to get there and finds the phone number fast
 
@@ -77,7 +77,7 @@ Desktop = `1440x900`, Mobile = `390x844` (tablet `768x1024` and minimum-width `3
 | 4 | Direct session anchors (Treatments) | Follow Home *Initial* / *Follow-Up* cards to `#initial-consultation` / `#follow-up-session` | ✅ | ✅ | Both sections visible immediately, clear sticky header, images decode cleanly | PASS (anchor clearance + image check) |
 | 5 | Stay-open FAQ (Treatments) | Open two items simultaneously | ✅ | ✅ | Both stay open (no `data-bs-parent`) | PASS (FAQ check) |
 | 6 | Travel tabs, step-free block & map (Visiting) | Switch *Rail & Bus* / *Car & Parking*; open/close `#mapModal`; confirm `#accessibility` is visible on load; inspect SVG | ✅ | ✅ | Tabs switch; `#mapModal` opens, passes axe, and closes on `Esc`; `#accessibility` always visible; map labels crisp | PASS (`qa:full`, both engines) |
-| 7 | Visit checklist (Booking) | Toggle *Quick visit checklist* | ✅ | ✅ | `.collapse` expands/closes, `aria-expanded` tracks state | PASS (collapse check) |
+| 7 | Session tabs & visit checklist (Booking) | Switch *Initial Consultation* / *Follow-Up* `.nav-pills`; toggle *Quick visit checklist* | ✅ | ✅ | Session tabs switch cleanly (`90min` / `45min` Cal.com iframes); `.collapse` expands/closes, `aria-expanded` tracks state | PASS (`qa:full`, both engines) |
 | 8 | Form validation (Contact) | Leave fields empty / type 5 chars in message; blur | ✅ | ✅ | No hints on load; hints appear only via `:user-invalid` after interaction | PASS (`:user-invalid` check, both engines) |
 | 9 | Enquiry flow (Contact → Thank You) | Submit valid form | ✅ | ✅ | `thank-you.html` shown with next steps + disclosure | PASS (GET action; live-site check) |
 | 10 | Tap-to-call | Click/tap header + body `tel:` links | ✅ | ✅ | Dialer invoked on mobile; number never wraps mid-digit (`&nbsp;` joins) | PASS (link check + html-validate `tel-non-breaking`) |
@@ -102,7 +102,7 @@ Desktop = `1440x900`, Mobile = `390x844` (tablet `768x1024` and minimum-width `3
 | `npm run qa:fast` | Stylelint + html-validate + Chromium/`axe-core` quick pass | PASS |
 | `npm run qa:full` | Stylelint + html-validate + `linkinator` + WebKit & Chromium Playwright/`axe-core` (4 breakpoints + interactive states incl. `#mapModal`) | PASS, `0` violations |
 | `npm run qa:w3c` | W3C Nu HTML + Jigsaw CSS (live validators) | `0` errors / `0` warnings on Jigsaw CSS (`2026-12-03`) & across all 9 HTML pages on Nu HTML (`vnu 26.11.20` baseline; post-modal HTML re-verified with `html-validate` due to Nu rate-limiting) |
-| `npm run qa:lighthouse` | Lighthouse `13.6.0`, milestone preset: `index.html` + `booking.html` × mobile + desktop (promoted `main`) | Mobile `97` / `99` Perf, `100` A11y/BP/SEO · Desktop `100/100/100/100` (see §5) |
+| `npm run qa:lighthouse` | Lighthouse `13.6.0`, milestone preset: `index.html` + `booking.html` × mobile + desktop (current `main` w/ Cal.com) | Mobile `95` / `99` Perf, `100` A11y/BP/SEO · Desktop `100/100/100/100` (see §5) |
 
 Screenshots of every clinic page (desktop `1440x900`, mobile `390x844`) and the validator/Lighthouse reports are stored in [`docs/screenshots/`](docs/screenshots/).
 
@@ -110,9 +110,9 @@ Screenshots of every clinic page (desktop `1440x900`, mobile `390x844`) and the 
 
 ## 5. Known Limitations & Deliberate Trade-offs
 
-- **Lighthouse runs against a local static-server preview** (no cache headers, single machine) — `lighthouse_qa.mjs` serves the exact site tree and reuses Playwright's Chromium binary. GitHub Pages serves the same assets from a global CDN with long `max-age` values, so production Core Web Vitals should be at least as good. Mobile Performance scores `97–99` due to sub-second LCP/FCP timing variance under Lighthouse's 4× CPU throttling; desktop scores `100`.
+- **Lighthouse runs against a local static-server preview** (no cache headers, single machine) — `lighthouse_qa.mjs` serves the exact site tree and reuses Playwright's Chromium binary. GitHub Pages serves the same assets from a global CDN with long `max-age` values, so production Core Web Vitals should be at least as good. Mobile Performance scores `95–99` due to sub-second LCP/FCP timing variance under Lighthouse's 4× CPU throttling; desktop scores `100`.
 - **`style.css` is intentionally not minified** (Lighthouse's `unminified-css` insight). Readable, commented code is a course requirement; the file is `748` lines / ~19.7 kB.
 - **~90% of CDN Bootstrap CSS is unused** (Lighthouse's `unused-css-rules` insight). Inherent to the locked decision to ship unmodified Bootstrap 5.3.9 via CDN rather than a custom build.
 - **Home session cards stack at `4:3` below `576px` (`col-12 col-sm-4`).** Keeping the photo full-width on narrow phones prevents cropping the consultation scenes into tall narrow strips, then switches to a compact side-by-side horizontal card from `576px` upward.
-- **The booking calendar is a third-party embed** (`<iframe>`); its internals are outside axe/overflow/validator reach. The page's own markup, fallback actions, and checklist are fully covered.
+- **The booking calendars are third-party embeds** (`<iframe>`s from `cal.com`); their internals are outside axe/overflow/validator reach (automated QA excludes `iframe` internals from `axe-core` and blocks service workers in headless WebKit so third-party Next.js RSC frames settle cleanly). The page's own `.nav-pills` switcher, fallback links, checklist, and cards are fully covered.
 - **The contact form uses `method="get"`** so it works on static GitHub Pages without a 405; field values therefore appear in the `thank-you.html` URL. This is covered by the educational disclosure on that page; a live handler is a planned production upgrade (see README).

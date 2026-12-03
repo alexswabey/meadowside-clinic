@@ -97,22 +97,59 @@
           <div class="col-lg-7">
             <span class="small text-uppercase fw-semibold clinic-eyebrow mb-2">Arrange a session</span>
             <h1 class="display-5 mb-2">Book an appointment</h1>
-            <p class="lead mb-4">
-              Pick an available slot directly in the calendar below, or message or phone Lydia if you would rather talk
-              things through first.
+            <p class="lead mb-3">
+              Choose an appointment type below to pick a time directly, or message or phone Lydia if you would rather
+              talk things through first.
             </p>
 
-            <!-- Online booking embed (zero custom JS via Koalendar ?embed=true iframe) -->
-            <div class="card shadow-sm overflow-hidden">
-              <iframe class="w-100 border-0 d-block" height="720"
-                src="https://koalendar.com/e/book-with-meadowside?embed=true"
-                title="Online appointment booking calendar for Meadowside Clinic"></iframe>
+            <!-- Session-type switcher (.nav-pills + zero-JS Cal.com iframes) -->
+            <ul class="nav nav-pills d-inline-flex flex-wrap gap-1 mb-3" id="bookingSessionTabs" role="tablist"
+              aria-label="Appointment types">
+              <li class="nav-item" role="none">
+                <button class="nav-link active" id="initial-booking-tab" data-bs-toggle="pill"
+                  data-bs-target="#initial-booking-pane" type="button" role="tab"
+                  aria-controls="initial-booking-pane" aria-selected="true">
+                  Initial Consultation &middot; 90 mins
+                </button>
+              </li>
+              <li class="nav-item" role="none">
+                <button class="nav-link" id="followup-booking-tab" data-bs-toggle="pill"
+                  data-bs-target="#followup-booking-pane" type="button" role="tab"
+                  aria-controls="followup-booking-pane" aria-selected="false">
+                  Follow-Up &middot; 45 mins
+                </button>
+              </li>
+            </ul>
+
+            <div class="tab-content" id="bookingSessionContent">
+              <div class="tab-pane fade show active" id="initial-booking-pane" role="tabpanel"
+                aria-labelledby="initial-booking-tab" tabindex="0">
+                <div class="card shadow-sm overflow-hidden">
+                  <iframe class="w-100 border-0 d-block" height="940"
+                    src="https://cal.com/alex-swabey-2muoos/90min?theme=light&amp;layout=month_view"
+                    title="Online booking calendar for Initial Consultation (90 minutes)"></iframe>
+                </div>
+                <p class="small text-body-secondary px-3 mt-2 mb-0">
+                  Calendar taking a moment to load?
+                  <a href="https://cal.com/alex-swabey-2muoos/90min" target="_blank" rel="noopener noreferrer">Open
+                    booking in a new tab &rarr;</a>
+                </p>
+              </div>
+
+              <div class="tab-pane fade" id="followup-booking-pane" role="tabpanel"
+                aria-labelledby="followup-booking-tab" tabindex="0">
+                <div class="card shadow-sm overflow-hidden">
+                  <iframe class="w-100 border-0 d-block" height="940" loading="lazy"
+                    src="https://cal.com/alex-swabey-2muoos/45min?theme=light&amp;layout=month_view"
+                    title="Online booking calendar for Follow-Up Session (45 minutes)"></iframe>
+                </div>
+                <p class="small text-body-secondary px-3 mt-2 mb-0">
+                  Calendar taking a moment to load?
+                  <a href="https://cal.com/alex-swabey-2muoos/45min" target="_blank" rel="noopener noreferrer">Open
+                    booking in a new tab &rarr;</a>
+                </p>
+              </div>
             </div>
-            <p class="small text-body-secondary mt-2 mb-0">
-              Calendar taking a moment to load?
-              <a href="https://koalendar.com/e/book-with-meadowside" target="_blank" rel="noopener noreferrer">Open
-                booking in a new tab &rarr;</a>
-            </p>
           </div>
 
           <div class="col-lg-5">
