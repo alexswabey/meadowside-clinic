@@ -392,11 +392,17 @@ header .navbar .btn-accent.active {
 }
 
 .clinic-eyebrow {
-  display: inline-flex;
+  display: flex;
   align-items: center;
+  width: fit-content;
   gap: 0.6rem;
+  line-height: 1.2;
   letter-spacing: 0.08em;
   color: var(--clinic-accent-dark);
+}
+
+.text-center .clinic-eyebrow {
+  margin-inline: auto;
 }
 
 .clinic-eyebrow::before {
